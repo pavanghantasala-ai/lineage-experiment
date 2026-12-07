@@ -94,4 +94,4 @@ Pilot episodes are tagged `pilot`/`pilot2` and excluded from every analysis.
 
 ## Deviations
 
-None yet.
+1. **Operational, not a change of design.** The first main run stopped when the OpenAI account ran out of credit. Conversations whose API calls failed were never written, and the runner now refuses to return an arm with missing conversations (`store.IncompleteArm`), so no selection uses partial data. After credit was added, the runs resumed from the saved conversations. No completed conversation was discarded or rerun.

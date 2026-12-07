@@ -28,6 +28,10 @@ class ProviderError(RuntimeError):
     pass
 
 
+class QuotaExhausted(ProviderError):
+    """The account is out of credit; retrying will not help."""
+
+
 def _endpoint(model):
     if model.startswith("ollama:"):
         return f"{OLLAMA}/chat/completions", {}, model.split(":", 1)[1], 900
@@ -63,7 +67,9 @@ def chat(model, messages, tools=None, temperature=0.0, max_tokens=700, seed=None
         except httpx.TransportError:
             time.sleep(2 + 2 ** attempt)
             continue
-        if r.status_code in (429, 500, 502, 503) :
+        if r.status_code == 429 and "insufficient_quota" in r.text:
+            raise QuotaExhausted(r.text[:300])
+        if r.status_code in (429, 500, 502, 503):
             time.sleep(min(60, 2 + 2 ** attempt))
             continue
         if r.status_code >= 400:

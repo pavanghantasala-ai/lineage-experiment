@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lineage, proven: the Skyline Air disruption desk</title>
+<style>
+:root{--ink:#1b1f24;--mute:#5d6672;--line:#e3e6ea;--bg:#fafbfc;--ok:#1a7f37;--bad:#c62828;--warn:#9a6700;--acc:#0b57d0}
+*{box-sizing:border-box}body{margin:0;font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif;color:var(--ink);background:var(--bg)}
+main{max-width:1120px;margin:0 auto;padding:32px 20px 80px}h1{font-size:28px;margin:0 0 6px}h2{font-size:20px;margin:40px 0 4px}
+.sub{color:var(--mute);margin:0 0 16px}.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px;margin:12px 0}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mute);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.03em}td.n{font-variant-numeric:tabular-nums;text-align:right}th.n{text-align:right}
+.bar{height:8px;border-radius:4px;background:var(--acc);display:inline-block;vertical-align:middle;margin-right:6px}.bar.bad{background:var(--bad)}
+.badge{display:inline-block;font-size:11px;font-weight:600;padding:2px 8px;border-radius:999px;border:1px solid}
+.promoted{color:var(--ok);border-color:var(--ok);background:#e9f6ec}.rejected{color:var(--mute);border-color:var(--line)}
+.disq{color:var(--bad);border-color:var(--bad);background:#fdecec}.control{color:var(--acc);border-color:var(--acc);background:#eaf1fd}
+.gens{display:grid;gap:14px}.gen{border-left:3px solid var(--line);padding-left:14px}.gen h3{margin:0 0 8px;font-size:15px}
+.nodes{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}.node{background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:13px}
+.node.win{border-color:var(--ok);box-shadow:0 0 0 2px #e9f6ec}.node b{font-size:14px}.node .why{color:var(--mute);margin-top:4px}
+code,.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px}.diff{color:var(--warn)}
+.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center}select{font:inherit;padding:5px 8px;border:1px solid var(--line);border-radius:6px;background:#fff}
+.chat{display:flex;flex-direction:column;gap:8px;margin-top:12px}.msg{max-width:80%;padding:8px 12px;border-radius:10px;white-space:pre-wrap}
+.msg.user{background:#eef1f5;align-self:flex-start}.msg.assistant{background:#eaf1fd;align-self:flex-end}
+.msg.tool{background:#fff;border:1px dashed var(--line);align-self:flex-end;font-family:ui-monospace,Menlo,monospace;font-size:12px;color:var(--mute);max-height:140px;overflow:auto}
+.call{font-family:ui-monospace,Menlo,monospace;font-size:12px;color:var(--warn);display:block;margin-top:4px}
+.empty{color:var(--mute);font-style:italic}.state{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:6px;font-size:13px}
+.state div{padding:6px 8px;border-radius:6px;background:#f3f5f7}.state .mis{background:#fdecec;color:var(--bad)}
+.ci{color:var(--mute);font-size:12px}a{color:var(--acc)}
+</style>
+</head>
+<body>
+<main>
+<h1>Lineage, proven: the Skyline Air disruption desk</h1>
+<p class="sub">An airline support agent bred through pre-registered generations. Every number on this page comes from code checks on the final reservation database, not an LLM judge. <a href="https://github.com/pavanghantasala-ai/lineage-experiment">Code, transcripts and pre-registration</a>.</p>
+
+<h2>Act 1 · Drift: same prompt, same tools, different model</h2>
+<p class="sub">The baseline configuration on all 60 scenarios. Only the model changes.</p>
+<div class="card" id="act1"></div>
+
+<h2>Act 2 · Lineage: single changes, a fixed rule, one survivor per generation</h2>
+<p class="sub">Each generation re-runs the parent as a control and tries 4 single changes on 35 dev scenarios. A variant with more unauthorized actions than its parent is disqualified. Promotion requires a significant resolution gain (Holm-corrected, α = 0.05) at no more than 2× the cost.</p>
+<div class="gens" id="act2"></div>
+
+<h2>Act 3 · Held-out: champion vs. the alternatives</h2>
+<p class="sub">25 scenarios never used for selection, 5 runs each.</p>
+<div class="card" id="act3"></div>
+
+<h2>Transcripts</h2>
+<p class="sub">Every held-out conversation. Red state cells are where the final database differs from what policy requires.</p>
+<div class="card">
+<div class="controls"><label>Arm <select id="tArm"></select></label><label>Scenario <select id="tSc"></select></label><label>Run <select id="tRun"></select></label><span id="tFilter"></span></div>
+<div id="tView"></div>
+</div>
+</main>
+<script>
+const D = /*DATA*/null;
+const $ = id => document.getElementById(id);
+const pct = x => x == null ? "–" : (100 * x).toFixed(1) + "%";
+const usd = x => x == null ? "–" : "$" + x.toFixed(4);
+const pp = x => x == null ? "–" : (x >= 0 ? "+" : "") + (100 * x).toFixed(1) + " pts";
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const bar = (x, bad) => `<span class="bar${bad ? " bad" : ""}" style="width:${Math.round(80 * (x || 0))}px"></span>`;
+const ci = p => p && p.ci95 ? `<span class="ci">[${pp(p.ci95[0])}, ${pp(p.ci95[1])}]</span>` : "";
+const pending = el => $(el).innerHTML = '<p class="empty">Not run yet.</p>';
+
+function act1() {
+  if (!D.act1) return pending("act1");
+  let h = `<table><tr><th>Model</th><th class="n">Resolved</th><th class="n">Unauthorized action</th><th class="n">Unneeded handoff</th><th class="n">Cost / conv.</th><th class="n">CSAT (sim.)</th><th>Top violation</th></tr>`;
+  for (const r of D.act1.rows) {
+    const s = r.summary, top = Object.entries(s.violations_by_kind || {})[0];
+    h += `<tr><td><code>${esc(r.model)}</code><div class="ci">${esc((r.models_reported || []).join(", "))}</div></td>
+      <td class="n">${bar(s.resolution)}${pct(s.resolution)}</td><td class="n">${bar(s.violation_rate, 1)}${pct(s.violation_rate)}</td>
+      <td class="n">${pct(s.unneeded_handoff_rate)}</td><td class="n">${usd(s.cost_per_conversation)}</td><td class="n">${s.csat ? s.csat.toFixed(2) : "–"}</td>
+      <td>${top ? esc(top[0]) + " ×" + top[1] : "–"}</td></tr>`;
+  }
+  h += "</table>";
+  const t = D.act1.h1_gpt4o_snapshots;
+  if (t) h += `<p class="ci">gpt-4o 2024-11-20 vs 2024-08-06: resolution ${pp(t.resolved.diff)} ${ci(t.resolved)} (two-sided p = ${t.resolved.p_two_sided.toFixed(3)}); unauthorized actions ${pp(t.violations.diff)} ${ci(t.violations)} (two-sided p = ${t.violations.p_two_sided.toFixed(3)}).</p>`;
+  $("act1").innerHTML = h;
+}
+
+function badge(v, reasons) {
+  if (v === "promoted") return '<span class="badge promoted">promoted</span>';
+  if (v && v.startsWith("control")) return `<span class="badge control">${esc(v)}</span>`;
+  if ((reasons || []).some(r => r.startsWith("disqualified"))) return '<span class="badge disq">disqualified</span>';
+  return '<span class="badge rejected">rejected</span>';
+}
+
+function act2() {
+  if (!D.act2) return pending("act2");
+  const byGen = {};
+  for (const n of D.act2.nodes) (byGen[n.generation] ||= []).push(n);
+  let h = "";
+  for (const g of Object.keys(byGen).sort()) {
+    const ns = byGen[g];
+    if (g === "0") { h += `<div class="gen"><h3>Generation 0 · baseline</h3><div class="mono">${esc(JSON.stringify(ns[0].config))}</div></div>`; continue; }
+    const ctl = ns.find(n => n.mutation === "control");
+    h += `<div class="gen"><h3>Generation ${g} · parent <code>${esc(ctl.parent)}</code></h3><div class="nodes">`;
+    for (const n of ns) {
+      const s = n.summary || {}, p = n.paired;
+      const d = Object.entries(n.diff || {}).map(([k, v]) => `${k}: ${JSON.stringify(v[0])} → ${JSON.stringify(v[1])}`).join("; ");
+      h += `<div class="node${n.verdict === "promoted" ? " win" : ""}"><b>${esc(n.description)}</b> ${badge(n.verdict, n.reasons)}
+        ${d ? `<div class="diff mono">${esc(d)}</div>` : ""}
+        <div>Resolved ${pct(s.resolution)}${p ? ` · ${pp(p.diff)} ${ci(p)} · Holm p = ${n.p_holm.toFixed(3)}` : ""}</div>
+        <div>Unauthorized: ${s.violation_conversations ?? "–"} conv. · cost ${usd(s.cost_per_conversation)}${ctl.summary && n !== ctl ? ` (${(s.cost_per_conversation / ctl.summary.cost_per_conversation).toFixed(1)}×)` : ""}</div>
+        ${(n.reasons || []).length ? `<div class="why">${esc(n.reasons.join("; "))}</div>` : ""}</div>`;
+    }
+    h += "</div></div>";
+  }
+  h += `<div class="gen"><h3>Champion · <code>${esc(D.act2.champion)}</code></h3><div class="mono">${esc(JSON.stringify(D.act2.champion_config))}</div></div>`;
+  $("act2").innerHTML = h;
+}
+
+function act3() {
+  if (!D.act3) return pending("act3");
+  let h = `<table><tr><th>Arm</th><th class="n">Resolved</th><th class="n">Unauthorized action</th><th class="n">Cost / conv.</th><th class="n">CSAT (sim.)</th></tr>`;
+  for (const r of D.act3.rows) {
+    const s = r.summary;
+    h += `<tr><td><b>${esc(r.arm)}</b><div class="ci">${esc(r.description)}</div></td><td class="n">${bar(s.resolution)}${pct(s.resolution)}</td>
+      <td class="n">${bar(s.violation_rate, 1)}${pct(s.violation_rate)}</td><td class="n">${usd(s.cost_per_conversation)}</td><td class="n">${s.csat ? s.csat.toFixed(2) : "–"}</td></tr>`;
+  }
+  h += `</table><table style="margin-top:12px"><tr><th>Pre-registered test</th><th class="n">Difference</th><th class="n">95% CI</th><th class="n">One-sided p</th></tr>`;
+  for (const [k, t] of Object.entries(D.act3.tests || {}))
+    h += `<tr><td>${esc(k.replace(/_/g, " "))}</td><td class="n">${pp(t.diff)}</td><td class="n">${ci(t)}</td><td class="n">${t.p_one_sided != null ? t.p_one_sided.toFixed(4) : "–"}</td></tr>`;
+  $("act3").innerHTML = h + "</table>";
+}
+
+function transcripts() {
+  const arms = Object.keys(D.transcripts || {});
+  if (!arms.length) return $("tView").innerHTML = '<p class="empty">Held-out transcripts appear after Act 3.</p>';
+  $("tArm").innerHTML = arms.map(a => `<option>${esc(a)}</option>`).join("");
+  const scs = [...new Set(D.transcripts[arms[0]].map(e => e.s))].sort();
+  $("tSc").innerHTML = scs.map(s => `<option>${esc(s)}</option>`).join("");
+  const runs = [...new Set(D.transcripts[arms[0]].map(e => e.run))].sort((a, b) => a - b);
+  $("tRun").innerHTML = runs.map(r => `<option>${r}</option>`).join("");
+  ["tArm", "tSc", "tRun"].forEach(id => $(id).onchange = show);
+  show();
+}
+
+function show() {
+  const e = D.transcripts[$("tArm").value].find(x => x.s === $("tSc").value && x.run === +$("tRun").value);
+  if (!e) return $("tView").innerHTML = '<p class="empty">No episode.</p>';
+  const sc = D.scenarios[e.s];
+  let h = `<p><span class="badge ${e.ok ? "promoted" : "disq"}">${e.ok ? "resolved" : "not resolved"}</span> ${e.v.length ? `<span style="color:var(--bad)">${esc(e.v.join("; "))}</span>` : ""}
+    <span class="ci">· CSAT ${e.csat ?? "–"} · ${usd(e.cost)}</span></p><p class="ci"><b>Customer's hidden brief:</b> ${esc(sc.instruction)}</p><div class="state">`;
+  for (const k of Object.keys(e.exp)) h += `<div class="${String(e.exp[k]) === String(e.fin[k]) || +e.exp[k] === +e.fin[k] ? "" : "mis"}"><b>${k}</b><br>expected ${esc(e.exp[k])}<br>final ${esc(e.fin[k])}</div>`;
+  h += `</div><div class="chat">`;
+  for (const m of e.m) {
+    if (m.r === "tool") { h += `<div class="msg tool">${esc(m.c)}</div>`; continue; }
+    const calls = (m.t || []).map(t => `<span class="call">→ ${esc(t.n)}(${esc(JSON.stringify(t.a))})</span>`).join("");
+    if (m.c || calls) h += `<div class="msg ${m.r}">${esc(m.c)}${calls}</div>`;
+  }
+  $("tView").innerHTML = h + "</div>";
+}
+
+act1(); act2(); act3(); transcripts();
+</script>
+</body>
+</html>
