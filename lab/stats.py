@@ -63,11 +63,12 @@ def paired(a_eps, b_eps, metric="resolved", n_boot=10000, seed=7):
             "p_two_sided": p2, "scenarios": len(d)}
 
 
-def holm(pvals):
-    """Holm-adjusted p-values, same order as input."""
+def holm(pvals, m=None):
+    """Holm-adjusted p-values, same order as input, correcting for m tests (default: len(pvals))."""
+    m = max(m or 0, len(pvals))
     order = sorted(range(len(pvals)), key=lambda i: pvals[i])
     adj, running = [0.0] * len(pvals), 0.0
     for rank, i in enumerate(order):
-        running = max(running, min(1.0, (len(pvals) - rank) * pvals[i]))
+        running = max(running, min(1.0, (m - rank) * pvals[i]))
         adj[i] = running
     return adj

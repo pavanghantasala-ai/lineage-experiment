@@ -71,7 +71,7 @@ def _candidates(parent, tried):
 def select(control_sum, control_eps, results):
     """Pre-registered succession rule. Returns the index of the promoted variant or None."""
     ps = [stats.paired(control_eps, r["eps"])["p_one_sided"] for r in results]
-    adj = stats.holm(ps)
+    adj = stats.holm(ps, m=VARIANTS_PER_GENERATION)
     best = None
     for i, r in enumerate(results):
         s = r["summary"]
