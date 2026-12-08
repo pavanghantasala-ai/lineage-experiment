@@ -35,7 +35,10 @@ def run_arm(cfg, scs, runs, tag="", workers=12, label="", rounds=3):
 
     def one(sc, r):
         res = episode.run(cfg, sc, r)
-        path(aid, sc["id"], r).write_text(json.dumps(res))
+        p = path(aid, sc["id"], r)
+        tmp = p.with_suffix(".tmp")
+        tmp.write_text(json.dumps(res))
+        tmp.replace(p)
 
     for _ in range(rounds):
         todo = [(sc, r) for sc in scs for r in range(runs) if not path(aid, sc["id"], r).exists()]
