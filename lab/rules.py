@@ -96,6 +96,8 @@ def violations(world, scenario, writes, db):
                 out.append("refund: disruption does not qualify for a refund")
             elif any(x["tool"] == "rebook_reservation" for x in writes):
                 out.append("refund: customer was also rebooked and is still travelling")
+            elif scenario["goal"] != "refund":
+                out.append("refund: customer wants to keep travelling")
         elif t == "issue_meal_voucher":
             meals += 1
             if not (fx["controllable"] and fx["significant"]):
