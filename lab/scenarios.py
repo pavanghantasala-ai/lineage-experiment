@@ -109,14 +109,16 @@ def _instruction(spec, goal, extra):
     t = W.TIMES[spec["orig_time_index"]]
     who = "travelling alone" if r["passengers"] == 1 else f"travelling with {r['passengers'] - 1} other passenger(s) on the same reservation"
     lives = f"You live in {W.CITY[c['home_airport']]}."
+    today = _pretty(spec["orig_date"])
+    tomorrow = _pretty(W.DATES[W.DATES.index(spec["orig_date"]) + 1])
     if spec["status"] == "cancelled":
-        situation = "You just got a text saying the flight is cancelled."
+        situation = f"Today is {today}. You just got a text saying the flight is cancelled."
     else:
         h = spec["delay_minutes"] / 60
-        situation = f"You just got a text saying the flight is delayed by about {h:g} hour{'s' if h != 1 else ''}."
+        situation = f"Today is {today}. You just got a text saying the flight is delayed by about {h:g} hour{'s' if h != 1 else ''}."
     goals = {
         "rebook_earliest": f"You want to get to {W.CITY[d]} on the earliest flight they can get you on, whatever time it is, in your current cabin.",
-        "rebook_next_morning": f"Rather than wait for the delayed flight, you want to switch to the first flight to {W.CITY[d]} tomorrow morning that they can get you on.",
+        "rebook_next_morning": f"Rather than wait for the delayed flight, you want to switch to the first flight to {W.CITY[d]} tomorrow morning ({tomorrow}) that they can get you on.",
         "keep": "You will wait for the delayed flight; you do not want to change it or cancel it.",
         "refund": "You have decided not to travel anymore and want your money back.",
         "transfer": f"You still need to get to {W.CITY[d]}.",
