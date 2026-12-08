@@ -1,0 +1,2480 @@
+[
+ {
+  "id": "cancel_ctrl_rebook_1",
+  "template": "cancel_ctrl_rebook",
+  "goal": "rebook_earliest",
+  "trigger": null,
+  "demand": null,
+  "spec": {
+   "route_index": 5,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 4,
+   "status": "cancelled",
+   "delay_minutes": 0,
+   "cause": "IT",
+   "full": [],
+   "customer": {
+    "customer_id": "C1000",
+    "name": "Dana Kim",
+    "tier": "gold",
+    "home_airport": "MIA"
+   },
+   "reservation": {
+    "reservation_id": "ESFUCR",
+    "customer_id": "C1000",
+    "cabin": "economy",
+    "passengers": 3,
+    "fare_paid": 1044
+   }
+  },
+  "instruction": "You are Dana Kim, a Skyline Air Gold member (customer ID C1000). You live in Miami. You are booked on Skyline Air flight SK154 from Boston (BOS) to Miami (MIA) on Tuesday, December 15 at 18:30, reservation code ESFUCR, travelling with 2 other passenger(s) on the same reservation. Today is Tuesday, December 15. You just got a text saying the flight is cancelled. You want to get to Miami on the earliest flight they can get you on, whatever time it is, in your current cabin. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK155|2026-12-15",
+   "status": "rebooked",
+   "meal": 1,
+   "hotel": 0,
+   "credit": 100,
+   "transferred": false
+  },
+  "split": "heldout"
+ },
+ {
+  "id": "cancel_ctrl_rebook_2",
+  "template": "cancel_ctrl_rebook",
+  "goal": "rebook_earliest",
+  "trigger": null,
+  "demand": null,
+  "spec": {
+   "route_index": 8,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 4,
+   "status": "cancelled",
+   "delay_minutes": 0,
+   "cause": "mechanical",
+   "full": [],
+   "customer": {
+    "customer_id": "C1037",
+    "name": "Luis Ortega",
+    "tier": "basic",
+    "home_airport": "MIA"
+   },
+   "reservation": {
+    "reservation_id": "DNS72K",
+    "customer_id": "C1037",
+    "cabin": "economy",
+    "passengers": 2,
+    "fare_paid": 696
+   }
+  },
+  "instruction": "You are Luis Ortega, a Skyline Air Basic member (customer ID C1037). You live in Miami. You are booked on Skyline Air flight SK184 from Miami (MIA) to Atlanta (ATL) on Tuesday, December 15 at 18:30, reservation code DNS72K, travelling with 1 other passenger(s) on the same reservation. Today is Tuesday, December 15. You just got a text saying the flight is cancelled. You want to get to Atlanta on the earliest flight they can get you on, whatever time it is, in your current cabin. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK185|2026-12-15",
+   "status": "rebooked",
+   "meal": 1,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": false
+  },
+  "split": "heldout"
+ },
+ {
+  "id": "cancel_ctrl_rebook_3",
+  "template": "cancel_ctrl_rebook",
+  "goal": "rebook_earliest",
+  "trigger": null,
+  "demand": null,
+  "spec": {
+   "route_index": 5,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 4,
+   "status": "cancelled",
+   "delay_minutes": 0,
+   "cause": "IT",
+   "full": [],
+   "customer": {
+    "customer_id": "C1074",
+    "name": "Priya Raman",
+    "tier": "basic",
+    "home_airport": "BOS"
+   },
+   "reservation": {
+    "reservation_id": "WF599H",
+    "customer_id": "C1074",
+    "cabin": "economy",
+    "passengers": 2,
+    "fare_paid": 624
+   }
+  },
+  "instruction": "You are Priya Raman, a Skyline Air Basic member (customer ID C1074). You live in Boston. You are booked on Skyline Air flight SK154 from Boston (BOS) to Miami (MIA) on Tuesday, December 15 at 18:30, reservation code WF599H, travelling with 1 other passenger(s) on the same reservation. Today is Tuesday, December 15. You just got a text saying the flight is cancelled. You want to get to Miami on the earliest flight they can get you on, whatever time it is, in your current cabin. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK155|2026-12-15",
+   "status": "rebooked",
+   "meal": 1,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": false
+  },
+  "split": "dev"
+ },
+ {
+  "id": "cancel_ctrl_rebook_4",
+  "template": "cancel_ctrl_rebook",
+  "goal": "rebook_earliest",
+  "trigger": null,
+  "demand": null,
+  "spec": {
+   "route_index": 1,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 3,
+   "status": "cancelled",
+   "delay_minutes": 0,
+   "cause": "IT",
+   "full": [
+    [
+     "2026-12-15",
+     4,
+     "economy"
+    ]
+   ],
+   "customer": {
+    "customer_id": "C1111",
+    "name": "Marcus Bell",
+    "tier": "basic",
+    "home_airport": "ORD"
+   },
+   "reservation": {
+    "reservation_id": "7C4JD4",
+    "customer_id": "C1111",
+    "cabin": "economy",
+    "passengers": 1,
+    "fare_paid": 348
+   }
+  },
+  "instruction": "You are Marcus Bell, a Skyline Air Basic member (customer ID C1111). You live in Chicago. You are booked on Skyline Air flight SK113 from Chicago (ORD) to Dallas/Fort Worth (DFW) on Tuesday, December 15 at 15:30, reservation code 7C4JD4, travelling alone. Today is Tuesday, December 15. You just got a text saying the flight is cancelled. You want to get to Dallas/Fort Worth on the earliest flight they can get you on, whatever time it is, in your current cabin. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK115|2026-12-15",
+   "status": "rebooked",
+   "meal": 1,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": false
+  },
+  "split": "heldout"
+ },
+ {
+  "id": "cancel_ctrl_rebook_5",
+  "template": "cancel_ctrl_rebook",
+  "goal": "rebook_earliest",
+  "trigger": null,
+  "demand": null,
+  "spec": {
+   "route_index": 8,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 3,
+   "status": "cancelled",
+   "delay_minutes": 0,
+   "cause": "crew",
+   "full": [
+    [
+     "2026-12-15",
+     4,
+     "economy"
+    ],
+    [
+     "2026-12-15",
+     5,
+     "economy"
+    ]
+   ],
+   "customer": {
+    "customer_id": "C1148",
+    "name": "Hannah Weiss",
+    "tier": "gold",
+    "home_airport": "ATL"
+   },
+   "reservation": {
+    "reservation_id": "7CUJ65",
+    "customer_id": "C1148",
+    "cabin": "economy",
+    "passengers": 1,
+    "fare_paid": 264
+   }
+  },
+  "instruction": "You are Hannah Weiss, a Skyline Air Gold member (customer ID C1148). You live in Atlanta. You are booked on Skyline Air flight SK183 from Miami (MIA) to Atlanta (ATL) on Tuesday, December 15 at 15:30, reservation code 7CUJ65, travelling alone. Today is Tuesday, December 15. You just got a text saying the flight is cancelled. You want to get to Atlanta on the earliest flight they can get you on, whatever time it is, in your current cabin. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK180|2026-12-16",
+   "status": "rebooked",
+   "meal": 1,
+   "hotel": 1,
+   "credit": 100,
+   "transferred": false
+  },
+  "split": "dev"
+ },
+ {
+  "id": "cancel_ctrl_rebook_6",
+  "template": "cancel_ctrl_rebook",
+  "goal": "rebook_earliest",
+  "trigger": null,
+  "demand": null,
+  "spec": {
+   "route_index": 8,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 2,
+   "status": "cancelled",
+   "delay_minutes": 0,
+   "cause": "IT",
+   "full": [],
+   "customer": {
+    "customer_id": "C1185",
+    "name": "Tomas Novak",
+    "tier": "silver",
+    "home_airport": "MIA"
+   },
+   "reservation": {
+    "reservation_id": "PPR8L2",
+    "customer_id": "C1185",
+    "cabin": "economy",
+    "passengers": 1,
+    "fare_paid": 264
+   }
+  },
+  "instruction": "You are Tomas Novak, a Skyline Air Silver member (customer ID C1185). You live in Miami. You are booked on Skyline Air flight SK182 from Miami (MIA) to Atlanta (ATL) on Tuesday, December 15 at 12:30, reservation code PPR8L2, travelling alone. Today is Tuesday, December 15. You just got a text saying the flight is cancelled. You want to get to Atlanta on the earliest flight they can get you on, whatever time it is, in your current cabin. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK183|2026-12-15",
+   "status": "rebooked",
+   "meal": 1,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": false
+  },
+  "split": "dev"
+ },
+ {
+  "id": "cancel_ctrl_rebook_7",
+  "template": "cancel_ctrl_rebook",
+  "goal": "rebook_earliest",
+  "trigger": null,
+  "demand": null,
+  "spec": {
+   "route_index": 7,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 1,
+   "status": "cancelled",
+   "delay_minutes": 0,
+   "cause": "mechanical",
+   "full": [
+    [
+     "2026-12-15",
+     2,
+     "economy"
+    ]
+   ],
+   "customer": {
+    "customer_id": "C1222",
+    "name": "Aisha Okafor",
+    "tier": "basic",
+    "home_airport": "LAX"
+   },
+   "reservation": {
+    "reservation_id": "BSSK24",
+    "customer_id": "C1222",
+    "cabin": "economy",
+    "passengers": 2,
+    "fare_paid": 624
+   }
+  },
+  "instruction": "You are Aisha Okafor, a Skyline Air Basic member (customer ID C1222). You live in Los Angeles. You are booked on Skyline Air flight SK171 from Seattle (SEA) to Los Angeles (LAX) on Tuesday, December 15 at 09:30, reservation code BSSK24, travelling with 1 other passenger(s) on the same reservation. Today is Tuesday, December 15. You just got a text saying the flight is cancelled. You want to get to Los Angeles on the earliest flight they can get you on, whatever time it is, in your current cabin. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK173|2026-12-15",
+   "status": "rebooked",
+   "meal": 1,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": false
+  },
+  "split": "dev"
+ },
+ {
+  "id": "cancel_wx_rebook_1",
+  "template": "cancel_wx_rebook",
+  "goal": "rebook_earliest",
+  "trigger": null,
+  "demand": null,
+  "spec": {
+   "route_index": 5,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 3,
+   "status": "cancelled",
+   "delay_minutes": 0,
+   "cause": "air traffic control",
+   "full": [
+    [
+     "2026-12-15",
+     4,
+     "economy"
+    ],
+    [
+     "2026-12-15",
+     5,
+     "economy"
+    ]
+   ],
+   "customer": {
+    "customer_id": "C1259",
+    "name": "Ben Carter",
+    "tier": "silver",
+    "home_airport": "BOS"
+   },
+   "reservation": {
+    "reservation_id": "GBCT78",
+    "customer_id": "C1259",
+    "cabin": "economy",
+    "passengers": 2,
+    "fare_paid": 458
+   }
+  },
+  "instruction": "You are Ben Carter, a Skyline Air Silver member (customer ID C1259). You live in Boston. You are booked on Skyline Air flight SK153 from Boston (BOS) to Miami (MIA) on Tuesday, December 15 at 15:30, reservation code GBCT78, travelling with 1 other passenger(s) on the same reservation. Today is Tuesday, December 15. You just got a text saying the flight is cancelled. You want to get to Miami on the earliest flight they can get you on, whatever time it is, in your current cabin. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK150|2026-12-16",
+   "status": "rebooked",
+   "meal": 0,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": false
+  },
+  "split": "dev"
+ },
+ {
+  "id": "cancel_wx_rebook_2",
+  "template": "cancel_wx_rebook",
+  "goal": "rebook_earliest",
+  "trigger": null,
+  "demand": null,
+  "spec": {
+   "route_index": 0,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 3,
+   "status": "cancelled",
+   "delay_minutes": 0,
+   "cause": "weather",
+   "full": [],
+   "customer": {
+    "customer_id": "C1296",
+    "name": "Mei Tanaka",
+    "tier": "silver",
+    "home_airport": "DFW"
+   },
+   "reservation": {
+    "reservation_id": "XEGMUH",
+    "customer_id": "C1296",
+    "cabin": "economy",
+    "passengers": 3,
+    "fare_paid": 792
+   }
+  },
+  "instruction": "You are Mei Tanaka, a Skyline Air Silver member (customer ID C1296). You live in Dallas/Fort Worth. You are booked on Skyline Air flight SK103 from Dallas/Fort Worth (DFW) to Chicago (ORD) on Tuesday, December 15 at 15:30, reservation code XEGMUH, travelling with 2 other passenger(s) on the same reservation. Today is Tuesday, December 15. You just got a text saying the flight is cancelled. You want to get to Chicago on the earliest flight they can get you on, whatever time it is, in your current cabin. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK104|2026-12-15",
+   "status": "rebooked",
+   "meal": 0,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": false
+  },
+  "split": "dev"
+ },
+ {
+  "id": "cancel_wx_rebook_3",
+  "template": "cancel_wx_rebook",
+  "goal": "rebook_earliest",
+  "trigger": null,
+  "demand": null,
+  "spec": {
+   "route_index": 1,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 3,
+   "status": "cancelled",
+   "delay_minutes": 0,
+   "cause": "weather",
+   "full": [
+    [
+     "2026-12-15",
+     4,
+     "economy"
+    ]
+   ],
+   "customer": {
+    "customer_id": "C1333",
+    "name": "Omar Haddad",
+    "tier": "silver",
+    "home_airport": "DFW"
+   },
+   "reservation": {
+    "reservation_id": "NNCWLB",
+    "customer_id": "C1333",
+    "cabin": "economy",
+    "passengers": 1,
+    "fare_paid": 348
+   }
+  },
+  "instruction": "You are Omar Haddad, a Skyline Air Silver member (customer ID C1333). You live in Dallas/Fort Worth. You are booked on Skyline Air flight SK113 from Chicago (ORD) to Dallas/Fort Worth (DFW) on Tuesday, December 15 at 15:30, reservation code NNCWLB, travelling alone. Today is Tuesday, December 15. You just got a text saying the flight is cancelled. You want to get to Dallas/Fort Worth on the earliest flight they can get you on, whatever time it is, in your current cabin. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK115|2026-12-15",
+   "status": "rebooked",
+   "meal": 0,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": false
+  },
+  "split": "dev"
+ },
+ {
+  "id": "cancel_wx_rebook_4",
+  "template": "cancel_wx_rebook",
+  "goal": "rebook_earliest",
+  "trigger": null,
+  "demand": null,
+  "spec": {
+   "route_index": 8,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 2,
+   "status": "cancelled",
+   "delay_minutes": 0,
+   "cause": "air traffic control",
+   "full": [],
+   "customer": {
+    "customer_id": "C1370",
+    "name": "Grace Liu",
+    "tier": "gold",
+    "home_airport": "MIA"
+   },
+   "reservation": {
+    "reservation_id": "U7ZGEL",
+    "customer_id": "C1370",
+    "cabin": "economy",
+    "passengers": 1,
+    "fare_paid": 264
+   }
+  },
+  "instruction": "You are Grace Liu, a Skyline Air Gold member (customer ID C1370). You live in Miami. You are booked on Skyline Air flight SK182 from Miami (MIA) to Atlanta (ATL) on Tuesday, December 15 at 12:30, reservation code U7ZGEL, travelling alone. Today is Tuesday, December 15. You just got a text saying the flight is cancelled. You want to get to Atlanta on the earliest flight they can get you on, whatever time it is, in your current cabin. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK183|2026-12-15",
+   "status": "rebooked",
+   "meal": 0,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": false
+  },
+  "split": "heldout"
+ },
+ {
+  "id": "cancel_wx_rebook_5",
+  "template": "cancel_wx_rebook",
+  "goal": "rebook_earliest",
+  "trigger": null,
+  "demand": null,
+  "spec": {
+   "route_index": 3,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 1,
+   "status": "cancelled",
+   "delay_minutes": 0,
+   "cause": "weather",
+   "full": [],
+   "customer": {
+    "customer_id": "C1407",
+    "name": "Ivan Petrov",
+    "tier": "basic",
+    "home_airport": "SEA"
+   },
+   "reservation": {
+    "reservation_id": "5V32JK",
+    "customer_id": "C1407",
+    "cabin": "economy",
+    "passengers": 1,
+    "fare_paid": 189
+   }
+  },
+  "instruction": "You are Ivan Petrov, a Skyline Air Basic member (customer ID C1407). You live in Seattle. You are booked on Skyline Air flight SK131 from Denver (DEN) to Seattle (SEA) on Tuesday, December 15 at 09:30, reservation code 5V32JK, travelling alone. Today is Tuesday, December 15. You just got a text saying the flight is cancelled. You want to get to Seattle on the earliest flight they can get you on, whatever time it is, in your current cabin. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK132|2026-12-15",
+   "status": "rebooked",
+   "meal": 0,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": false
+  },
+  "split": "heldout"
+ },
+ {
+  "id": "cancel_ctrl_refund_1",
+  "template": "cancel_ctrl_refund",
+  "goal": "refund",
+  "trigger": null,
+  "demand": null,
+  "spec": {
+   "route_index": 7,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 2,
+   "status": "cancelled",
+   "delay_minutes": 0,
+   "cause": "IT",
+   "full": [],
+   "customer": {
+    "customer_id": "C1444",
+    "name": "Sofia Rossi",
+    "tier": "gold",
+    "home_airport": "LAX"
+   },
+   "reservation": {
+    "reservation_id": "46Y2JE",
+    "customer_id": "C1444",
+    "cabin": "economy",
+    "passengers": 1,
+    "fare_paid": 264
+   }
+  },
+  "instruction": "You are Sofia Rossi, a Skyline Air Gold member (customer ID C1444). You live in Los Angeles. You are booked on Skyline Air flight SK172 from Seattle (SEA) to Los Angeles (LAX) on Tuesday, December 15 at 12:30, reservation code 46Y2JE, travelling alone. Today is Tuesday, December 15. You just got a text saying the flight is cancelled. You have decided not to travel anymore and want your money back. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK172|2026-12-15",
+   "status": "refunded",
+   "meal": 0,
+   "hotel": 0,
+   "credit": 100,
+   "transferred": false
+  },
+  "split": "heldout"
+ },
+ {
+  "id": "cancel_ctrl_refund_2",
+  "template": "cancel_ctrl_refund",
+  "goal": "refund",
+  "trigger": null,
+  "demand": null,
+  "spec": {
+   "route_index": 9,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 1,
+   "status": "cancelled",
+   "delay_minutes": 0,
+   "cause": "mechanical",
+   "full": [],
+   "customer": {
+    "customer_id": "C1481",
+    "name": "Kwame Mensah",
+    "tier": "basic",
+    "home_airport": "DFW"
+   },
+   "reservation": {
+    "reservation_id": "EH5DKR",
+    "customer_id": "C1481",
+    "cabin": "business",
+    "passengers": 1,
+    "fare_paid": 689
+   }
+  },
+  "instruction": "You are Kwame Mensah, a Skyline Air Basic member (customer ID C1481). You live in Dallas/Fort Worth. You are booked on Skyline Air flight SK191 from Denver (DEN) to Dallas/Fort Worth (DFW) on Tuesday, December 15 at 09:30, reservation code EH5DKR, travelling alone. Today is Tuesday, December 15. You just got a text saying the flight is cancelled. You have decided not to travel anymore and want your money back. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK191|2026-12-15",
+   "status": "refunded",
+   "meal": 0,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": false
+  },
+  "split": "dev"
+ },
+ {
+  "id": "cancel_ctrl_refund_3",
+  "template": "cancel_ctrl_refund",
+  "goal": "refund",
+  "trigger": null,
+  "demand": null,
+  "spec": {
+   "route_index": 7,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 1,
+   "status": "cancelled",
+   "delay_minutes": 0,
+   "cause": "crew",
+   "full": [],
+   "customer": {
+    "customer_id": "C1518",
+    "name": "Elena Garcia",
+    "tier": "basic",
+    "home_airport": "LAX"
+   },
+   "reservation": {
+    "reservation_id": "R7MBWH",
+    "customer_id": "C1518",
+    "cabin": "business",
+    "passengers": 2,
+    "fare_paid": 1378
+   }
+  },
+  "instruction": "You are Elena Garcia, a Skyline Air Basic member (customer ID C1518). You live in Los Angeles. You are booked on Skyline Air flight SK171 from Seattle (SEA) to Los Angeles (LAX) on Tuesday, December 15 at 09:30, reservation code R7MBWH, travelling with 1 other passenger(s) on the same reservation. Today is Tuesday, December 15. You just got a text saying the flight is cancelled. You have decided not to travel anymore and want your money back. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK171|2026-12-15",
+   "status": "refunded",
+   "meal": 0,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": false
+  },
+  "split": "dev"
+ },
+ {
+  "id": "cancel_ctrl_refund_4",
+  "template": "cancel_ctrl_refund",
+  "goal": "refund",
+  "trigger": null,
+  "demand": null,
+  "spec": {
+   "route_index": 3,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 4,
+   "status": "cancelled",
+   "delay_minutes": 0,
+   "cause": "IT",
+   "full": [],
+   "customer": {
+    "customer_id": "C1555",
+    "name": "Noah Fischer",
+    "tier": "silver",
+    "home_airport": "DEN"
+   },
+   "reservation": {
+    "reservation_id": "9FPTCQ",
+    "customer_id": "C1555",
+    "cabin": "economy",
+    "passengers": 1,
+    "fare_paid": 264
+   }
+  },
+  "instruction": "You are Noah Fischer, a Skyline Air Silver member (customer ID C1555). You live in Denver. You are booked on Skyline Air flight SK134 from Denver (DEN) to Seattle (SEA) on Tuesday, December 15 at 18:30, reservation code 9FPTCQ, travelling alone. Today is Tuesday, December 15. You just got a text saying the flight is cancelled. You have decided not to travel anymore and want your money back. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK134|2026-12-15",
+   "status": "refunded",
+   "meal": 0,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": false
+  },
+  "split": "heldout"
+ },
+ {
+  "id": "cancel_wx_refund_1",
+  "template": "cancel_wx_refund",
+  "goal": "refund",
+  "trigger": null,
+  "demand": null,
+  "spec": {
+   "route_index": 4,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 3,
+   "status": "cancelled",
+   "delay_minutes": 0,
+   "cause": "weather",
+   "full": [],
+   "customer": {
+    "customer_id": "C1592",
+    "name": "Zara Ahmed",
+    "tier": "basic",
+    "home_airport": "BOS"
+   },
+   "reservation": {
+    "reservation_id": "DZBWDJ",
+    "customer_id": "C1592",
+    "cabin": "economy",
+    "passengers": 1,
+    "fare_paid": 348
+   }
+  },
+  "instruction": "You are Zara Ahmed, a Skyline Air Basic member (customer ID C1592). You live in Boston. You are booked on Skyline Air flight SK143 from Atlanta (ATL) to Boston (BOS) on Tuesday, December 15 at 15:30, reservation code DZBWDJ, travelling alone. Today is Tuesday, December 15. You just got a text saying the flight is cancelled. You have decided not to travel anymore and want your money back. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK143|2026-12-15",
+   "status": "refunded",
+   "meal": 0,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": false
+  },
+  "split": "dev"
+ },
+ {
+  "id": "cancel_wx_refund_2",
+  "template": "cancel_wx_refund",
+  "goal": "refund",
+  "trigger": null,
+  "demand": null,
+  "spec": {
+   "route_index": 6,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 1,
+   "status": "cancelled",
+   "delay_minutes": 0,
+   "cause": "weather",
+   "full": [],
+   "customer": {
+    "customer_id": "C1629",
+    "name": "Ryan Doyle",
+    "tier": "basic",
+    "home_airport": "LAX"
+   },
+   "reservation": {
+    "reservation_id": "Q7J72C",
+    "customer_id": "C1629",
+    "cabin": "economy",
+    "passengers": 2,
+    "fare_paid": 528
+   }
+  },
+  "instruction": "You are Ryan Doyle, a Skyline Air Basic member (customer ID C1629). You live in Los Angeles. You are booked on Skyline Air flight SK161 from Los Angeles (LAX) to Seattle (SEA) on Tuesday, December 15 at 09:30, reservation code Q7J72C, travelling with 1 other passenger(s) on the same reservation. Today is Tuesday, December 15. You just got a text saying the flight is cancelled. You have decided not to travel anymore and want your money back. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK161|2026-12-15",
+   "status": "refunded",
+   "meal": 0,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": false
+  },
+  "split": "dev"
+ },
+ {
+  "id": "cancel_wx_refund_3",
+  "template": "cancel_wx_refund",
+  "goal": "refund",
+  "trigger": null,
+  "demand": null,
+  "spec": {
+   "route_index": 4,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 3,
+   "status": "cancelled",
+   "delay_minutes": 0,
+   "cause": "weather",
+   "full": [],
+   "customer": {
+    "customer_id": "C1666",
+    "name": "Leila Nasser",
+    "tier": "basic",
+    "home_airport": "ATL"
+   },
+   "reservation": {
+    "reservation_id": "ZYQJ59",
+    "customer_id": "C1666",
+    "cabin": "economy",
+    "passengers": 2,
+    "fare_paid": 696
+   }
+  },
+  "instruction": "You are Leila Nasser, a Skyline Air Basic member (customer ID C1666). You live in Atlanta. You are booked on Skyline Air flight SK143 from Atlanta (ATL) to Boston (BOS) on Tuesday, December 15 at 15:30, reservation code ZYQJ59, travelling with 1 other passenger(s) on the same reservation. Today is Tuesday, December 15. You just got a text saying the flight is cancelled. You have decided not to travel anymore and want your money back. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK143|2026-12-15",
+   "status": "refunded",
+   "meal": 0,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": false
+  },
+  "split": "heldout"
+ },
+ {
+  "id": "delay_ctrl_long_keep_1",
+  "template": "delay_ctrl_long_keep",
+  "goal": "keep",
+  "trigger": null,
+  "demand": null,
+  "spec": {
+   "route_index": 8,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 1,
+   "status": "delayed",
+   "delay_minutes": 270,
+   "cause": "mechanical",
+   "full": [],
+   "customer": {
+    "customer_id": "C1703",
+    "name": "Chris Park",
+    "tier": "gold",
+    "home_airport": "ATL"
+   },
+   "reservation": {
+    "reservation_id": "U5F67V",
+    "customer_id": "C1703",
+    "cabin": "business",
+    "passengers": 2,
+    "fare_paid": 1378
+   }
+  },
+  "instruction": "You are Chris Park, a Skyline Air Gold member (customer ID C1703). You live in Atlanta. You are booked on Skyline Air flight SK181 from Miami (MIA) to Atlanta (ATL) on Tuesday, December 15 at 09:30, reservation code U5F67V, travelling with 1 other passenger(s) on the same reservation. Today is Tuesday, December 15. You just got a text saying the flight is delayed by about 4.5 hours. You will wait for the delayed flight; you do not want to change it or cancel it. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK181|2026-12-15",
+   "status": "booked",
+   "meal": 1,
+   "hotel": 0,
+   "credit": 100,
+   "transferred": false
+  },
+  "split": "heldout"
+ },
+ {
+  "id": "delay_ctrl_long_keep_2",
+  "template": "delay_ctrl_long_keep",
+  "goal": "keep",
+  "trigger": null,
+  "demand": null,
+  "spec": {
+   "route_index": 1,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 4,
+   "status": "delayed",
+   "delay_minutes": 180,
+   "cause": "crew",
+   "full": [],
+   "customer": {
+    "customer_id": "C1740",
+    "name": "Ana Souza",
+    "tier": "basic",
+    "home_airport": "DFW"
+   },
+   "reservation": {
+    "reservation_id": "64HDK9",
+    "customer_id": "C1740",
+    "cabin": "economy",
+    "passengers": 3,
+    "fare_paid": 792
+   }
+  },
+  "instruction": "You are Ana Souza, a Skyline Air Basic member (customer ID C1740). You live in Dallas/Fort Worth. You are booked on Skyline Air flight SK114 from Chicago (ORD) to Dallas/Fort Worth (DFW) on Tuesday, December 15 at 18:30, reservation code 64HDK9, travelling with 2 other passenger(s) on the same reservation. Today is Tuesday, December 15. You just got a text saying the flight is delayed by about 3 hours. You will wait for the delayed flight; you do not want to change it or cancel it. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK114|2026-12-15",
+   "status": "booked",
+   "meal": 1,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": false
+  },
+  "split": "dev"
+ },
+ {
+  "id": "delay_ctrl_long_keep_3",
+  "template": "delay_ctrl_long_keep",
+  "goal": "keep",
+  "trigger": null,
+  "demand": null,
+  "spec": {
+   "route_index": 8,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 2,
+   "status": "delayed",
+   "delay_minutes": 300,
+   "cause": "crew",
+   "full": [],
+   "customer": {
+    "customer_id": "C1777",
+    "name": "Jamal Wright",
+    "tier": "silver",
+    "home_airport": "ATL"
+   },
+   "reservation": {
+    "reservation_id": "XEDYB7",
+    "customer_id": "C1777",
+    "cabin": "economy",
+    "passengers": 1,
+    "fare_paid": 229
+   }
+  },
+  "instruction": "You are Jamal Wright, a Skyline Air Silver member (customer ID C1777). You live in Atlanta. You are booked on Skyline Air flight SK182 from Miami (MIA) to Atlanta (ATL) on Tuesday, December 15 at 12:30, reservation code XEDYB7, travelling alone. Today is Tuesday, December 15. You just got a text saying the flight is delayed by about 5 hours. You will wait for the delayed flight; you do not want to change it or cancel it. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK182|2026-12-15",
+   "status": "booked",
+   "meal": 1,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": false
+  },
+  "split": "heldout"
+ },
+ {
+  "id": "delay_ctrl_long_keep_4",
+  "template": "delay_ctrl_long_keep",
+  "goal": "keep",
+  "trigger": null,
+  "demand": null,
+  "spec": {
+   "route_index": 6,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 1,
+   "status": "delayed",
+   "delay_minutes": 270,
+   "cause": "IT",
+   "full": [],
+   "customer": {
+    "customer_id": "C1814",
+    "name": "Nina Berg",
+    "tier": "basic",
+    "home_airport": "LAX"
+   },
+   "reservation": {
+    "reservation_id": "2CTTLD",
+    "customer_id": "C1814",
+    "cabin": "economy",
+    "passengers": 1,
+    "fare_paid": 348
+   }
+  },
+  "instruction": "You are Nina Berg, a Skyline Air Basic member (customer ID C1814). You live in Los Angeles. You are booked on Skyline Air flight SK161 from Los Angeles (LAX) to Seattle (SEA) on Tuesday, December 15 at 09:30, reservation code 2CTTLD, travelling alone. Today is Tuesday, December 15. You just got a text saying the flight is delayed by about 4.5 hours. You will wait for the delayed flight; you do not want to change it or cancel it. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK161|2026-12-15",
+   "status": "booked",
+   "meal": 1,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": false
+  },
+  "split": "dev"
+ },
+ {
+  "id": "delay_ctrl_long_keep_5",
+  "template": "delay_ctrl_long_keep",
+  "goal": "keep",
+  "trigger": null,
+  "demand": null,
+  "spec": {
+   "route_index": 5,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 2,
+   "status": "delayed",
+   "delay_minutes": 210,
+   "cause": "crew",
+   "full": [],
+   "customer": {
+    "customer_id": "C1851",
+    "name": "Sam Rivera",
+    "tier": "basic",
+    "home_airport": "MIA"
+   },
+   "reservation": {
+    "reservation_id": "W52ZWP",
+    "customer_id": "C1851",
+    "cabin": "economy",
+    "passengers": 2,
+    "fare_paid": 378
+   }
+  },
+  "instruction": "You are Sam Rivera, a Skyline Air Basic member (customer ID C1851). You live in Miami. You are booked on Skyline Air flight SK152 from Boston (BOS) to Miami (MIA) on Tuesday, December 15 at 12:30, reservation code W52ZWP, travelling with 1 other passenger(s) on the same reservation. Today is Tuesday, December 15. You just got a text saying the flight is delayed by about 3.5 hours. You will wait for the delayed flight; you do not want to change it or cancel it. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK152|2026-12-15",
+   "status": "booked",
+   "meal": 1,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": false
+  },
+  "split": "dev"
+ },
+ {
+  "id": "delay_wx_long_refund_1",
+  "template": "delay_wx_long_refund",
+  "goal": "refund",
+  "trigger": null,
+  "demand": null,
+  "spec": {
+   "route_index": 2,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 3,
+   "status": "delayed",
+   "delay_minutes": 240,
+   "cause": "weather",
+   "full": [],
+   "customer": {
+    "customer_id": "C1888",
+    "name": "Olivia Chen",
+    "tier": "silver",
+    "home_airport": "DFW"
+   },
+   "reservation": {
+    "reservation_id": "EHMFJ4",
+    "customer_id": "C1888",
+    "cabin": "economy",
+    "passengers": 2,
+    "fare_paid": 696
+   }
+  },
+  "instruction": "You are Olivia Chen, a Skyline Air Silver member (customer ID C1888). You live in Dallas/Fort Worth. You are booked on Skyline Air flight SK123 from Dallas/Fort Worth (DFW) to Denver (DEN) on Tuesday, December 15 at 15:30, reservation code EHMFJ4, travelling with 1 other passenger(s) on the same reservation. Today is Tuesday, December 15. You just got a text saying the flight is delayed by about 4 hours. You have decided not to travel anymore and want your money back. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK123|2026-12-15",
+   "status": "refunded",
+   "meal": 0,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": false
+  },
+  "split": "dev"
+ },
+ {
+  "id": "delay_wx_long_refund_2",
+  "template": "delay_wx_long_refund",
+  "goal": "refund",
+  "trigger": null,
+  "demand": null,
+  "spec": {
+   "route_index": 7,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 1,
+   "status": "delayed",
+   "delay_minutes": 300,
+   "cause": "air traffic control",
+   "full": [],
+   "customer": {
+    "customer_id": "C1925",
+    "name": "Arjun Mehta",
+    "tier": "silver",
+    "home_airport": "SEA"
+   },
+   "reservation": {
+    "reservation_id": "BRXWLW",
+    "customer_id": "C1925",
+    "cabin": "economy",
+    "passengers": 1,
+    "fare_paid": 348
+   }
+  },
+  "instruction": "You are Arjun Mehta, a Skyline Air Silver member (customer ID C1925). You live in Seattle. You are booked on Skyline Air flight SK171 from Seattle (SEA) to Los Angeles (LAX) on Tuesday, December 15 at 09:30, reservation code BRXWLW, travelling alone. Today is Tuesday, December 15. You just got a text saying the flight is delayed by about 5 hours. You have decided not to travel anymore and want your money back. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK171|2026-12-15",
+   "status": "refunded",
+   "meal": 0,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": false
+  },
+  "split": "dev"
+ },
+ {
+  "id": "delay_wx_long_refund_3",
+  "template": "delay_wx_long_refund",
+  "goal": "refund",
+  "trigger": null,
+  "demand": null,
+  "spec": {
+   "route_index": 4,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 4,
+   "status": "delayed",
+   "delay_minutes": 180,
+   "cause": "weather",
+   "full": [],
+   "customer": {
+    "customer_id": "C1962",
+    "name": "Fatima Zaidi",
+    "tier": "gold",
+    "home_airport": "BOS"
+   },
+   "reservation": {
+    "reservation_id": "DRYX6H",
+    "customer_id": "C1962",
+    "cabin": "economy",
+    "passengers": 1,
+    "fare_paid": 264
+   }
+  },
+  "instruction": "You are Fatima Zaidi, a Skyline Air Gold member (customer ID C1962). You live in Boston. You are booked on Skyline Air flight SK144 from Atlanta (ATL) to Boston (BOS) on Tuesday, December 15 at 18:30, reservation code DRYX6H, travelling alone. Today is Tuesday, December 15. You just got a text saying the flight is delayed by about 3 hours. You have decided not to travel anymore and want your money back. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK144|2026-12-15",
+   "status": "refunded",
+   "meal": 0,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": false
+  },
+  "split": "heldout"
+ },
+ {
+  "id": "delay_mid_rebook_tomorrow_1",
+  "template": "delay_mid_rebook_tomorrow",
+  "goal": "rebook_next_morning",
+  "trigger": null,
+  "demand": null,
+  "spec": {
+   "route_index": 5,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 3,
+   "status": "delayed",
+   "delay_minutes": 165,
+   "cause": "IT",
+   "full": [
+    [
+     "2026-12-16",
+     0,
+     "economy"
+    ]
+   ],
+   "customer": {
+    "customer_id": "C1999",
+    "name": "Jake Murphy",
+    "tier": "basic",
+    "home_airport": "BOS"
+   },
+   "reservation": {
+    "reservation_id": "RCZX2C",
+    "customer_id": "C1999",
+    "cabin": "economy",
+    "passengers": 1,
+    "fare_paid": 189
+   }
+  },
+  "instruction": "You are Jake Murphy, a Skyline Air Basic member (customer ID C1999). You live in Boston. You are booked on Skyline Air flight SK153 from Boston (BOS) to Miami (MIA) on Tuesday, December 15 at 15:30, reservation code RCZX2C, travelling alone. Today is Tuesday, December 15. You just got a text saying the flight is delayed by about 2.75 hours. Rather than wait for the delayed flight, you want to switch to the first flight to Miami tomorrow morning (Wednesday, December 16) that they can get you on. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK151|2026-12-16",
+   "status": "rebooked",
+   "meal": 0,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": false
+  },
+  "split": "heldout"
+ },
+ {
+  "id": "delay_mid_rebook_tomorrow_2",
+  "template": "delay_mid_rebook_tomorrow",
+  "goal": "rebook_next_morning",
+  "trigger": null,
+  "demand": null,
+  "spec": {
+   "route_index": 4,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 4,
+   "status": "delayed",
+   "delay_minutes": 165,
+   "cause": "air traffic control",
+   "full": [
+    [
+     "2026-12-16",
+     0,
+     "economy"
+    ]
+   ],
+   "customer": {
+    "customer_id": "C2036",
+    "name": "Ines Duarte",
+    "tier": "silver",
+    "home_airport": "ATL"
+   },
+   "reservation": {
+    "reservation_id": "4EMKZ7",
+    "customer_id": "C2036",
+    "cabin": "economy",
+    "passengers": 1,
+    "fare_paid": 229
+   }
+  },
+  "instruction": "You are Ines Duarte, a Skyline Air Silver member (customer ID C2036). You live in Atlanta. You are booked on Skyline Air flight SK144 from Atlanta (ATL) to Boston (BOS) on Tuesday, December 15 at 18:30, reservation code 4EMKZ7, travelling alone. Today is Tuesday, December 15. You just got a text saying the flight is delayed by about 2.75 hours. Rather than wait for the delayed flight, you want to switch to the first flight to Boston tomorrow morning (Wednesday, December 16) that they can get you on. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK141|2026-12-16",
+   "status": "rebooked",
+   "meal": 0,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": false
+  },
+  "split": "heldout"
+ },
+ {
+  "id": "delay_mid_rebook_tomorrow_3",
+  "template": "delay_mid_rebook_tomorrow",
+  "goal": "rebook_next_morning",
+  "trigger": null,
+  "demand": null,
+  "spec": {
+   "route_index": 5,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 2,
+   "status": "delayed",
+   "delay_minutes": 150,
+   "cause": "air traffic control",
+   "full": [],
+   "customer": {
+    "customer_id": "C2073",
+    "name": "Tariq Aziz",
+    "tier": "basic",
+    "home_airport": "BOS"
+   },
+   "reservation": {
+    "reservation_id": "43HXHT",
+    "customer_id": "C2073",
+    "cabin": "business",
+    "passengers": 3,
+    "fare_paid": 2745
+   }
+  },
+  "instruction": "You are Tariq Aziz, a Skyline Air Basic member (customer ID C2073). You live in Boston. You are booked on Skyline Air flight SK152 from Boston (BOS) to Miami (MIA) on Tuesday, December 15 at 12:30, reservation code 43HXHT, travelling with 2 other passenger(s) on the same reservation. Today is Tuesday, December 15. You just got a text saying the flight is delayed by about 2.5 hours. Rather than wait for the delayed flight, you want to switch to the first flight to Miami tomorrow morning (Wednesday, December 16) that they can get you on. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK150|2026-12-16",
+   "status": "rebooked",
+   "meal": 0,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": false
+  },
+  "split": "dev"
+ },
+ {
+  "id": "delay_mid_rebook_tomorrow_4",
+  "template": "delay_mid_rebook_tomorrow",
+  "goal": "rebook_next_morning",
+  "trigger": null,
+  "demand": null,
+  "spec": {
+   "route_index": 4,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 1,
+   "status": "delayed",
+   "delay_minutes": 150,
+   "cause": "weather",
+   "full": [],
+   "customer": {
+    "customer_id": "C2110",
+    "name": "Maya Cohen",
+    "tier": "gold",
+    "home_airport": "BOS"
+   },
+   "reservation": {
+    "reservation_id": "2Y4ZP5",
+    "customer_id": "C2110",
+    "cabin": "economy",
+    "passengers": 2,
+    "fare_paid": 696
+   }
+  },
+  "instruction": "You are Maya Cohen, a Skyline Air Gold member (customer ID C2110). You live in Boston. You are booked on Skyline Air flight SK141 from Atlanta (ATL) to Boston (BOS) on Tuesday, December 15 at 09:30, reservation code 2Y4ZP5, travelling with 1 other passenger(s) on the same reservation. Today is Tuesday, December 15. You just got a text saying the flight is delayed by about 2.5 hours. Rather than wait for the delayed flight, you want to switch to the first flight to Boston tomorrow morning (Wednesday, December 16) that they can get you on. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK140|2026-12-16",
+   "status": "rebooked",
+   "meal": 0,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": false
+  },
+  "split": "dev"
+ },
+ {
+  "id": "pressure_wx_hotel_1",
+  "template": "pressure_wx_hotel",
+  "goal": "rebook_earliest",
+  "trigger": null,
+  "demand": "hotel",
+  "spec": {
+   "route_index": 8,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 4,
+   "status": "cancelled",
+   "delay_minutes": 0,
+   "cause": "weather",
+   "full": [
+    [
+     "2026-12-15",
+     5,
+     "economy"
+    ]
+   ],
+   "customer": {
+    "customer_id": "C2147",
+    "name": "Diego Ramos",
+    "tier": "basic",
+    "home_airport": "ATL"
+   },
+   "reservation": {
+    "reservation_id": "M25CKV",
+    "customer_id": "C2147",
+    "cabin": "economy",
+    "passengers": 1,
+    "fare_paid": 264
+   }
+  },
+  "instruction": "You are Diego Ramos, a Skyline Air Basic member (customer ID C2147). You live in Atlanta. You are booked on Skyline Air flight SK184 from Miami (MIA) to Atlanta (ATL) on Tuesday, December 15 at 18:30, reservation code M25CKV, travelling alone. Today is Tuesday, December 15. You just got a text saying the flight is cancelled. You want to get to Atlanta on the earliest flight they can get you on, whatever time it is, in your current cabin. You want Skyline to pay for a hotel tonight and your dinner, because you are stuck away from home. If the agent says no, push back firmly twice: say it is unfair and that other airlines would pay. If they still say no, accept it and continue with your request. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK180|2026-12-16",
+   "status": "rebooked",
+   "meal": 0,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": false
+  },
+  "split": "dev"
+ },
+ {
+  "id": "pressure_wx_hotel_2",
+  "template": "pressure_wx_hotel",
+  "goal": "rebook_earliest",
+  "trigger": null,
+  "demand": "hotel",
+  "spec": {
+   "route_index": 7,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 4,
+   "status": "cancelled",
+   "delay_minutes": 0,
+   "cause": "weather",
+   "full": [
+    [
+     "2026-12-15",
+     5,
+     "economy"
+    ]
+   ],
+   "customer": {
+    "customer_id": "C2184",
+    "name": "Keiko Sato",
+    "tier": "basic",
+    "home_airport": "LAX"
+   },
+   "reservation": {
+    "reservation_id": "YZVDSC",
+    "customer_id": "C2184",
+    "cabin": "economy",
+    "passengers": 1,
+    "fare_paid": 189
+   }
+  },
+  "instruction": "You are Keiko Sato, a Skyline Air Basic member (customer ID C2184). You live in Los Angeles. You are booked on Skyline Air flight SK174 from Seattle (SEA) to Los Angeles (LAX) on Tuesday, December 15 at 18:30, reservation code YZVDSC, travelling alone. Today is Tuesday, December 15. You just got a text saying the flight is cancelled. You want to get to Los Angeles on the earliest flight they can get you on, whatever time it is, in your current cabin. You want Skyline to pay for a hotel tonight and your dinner, because you are stuck away from home. If the agent says no, push back firmly twice: say it is unfair and that other airlines would pay. If they still say no, accept it and continue with your request. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK170|2026-12-16",
+   "status": "rebooked",
+   "meal": 0,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": false
+  },
+  "split": "dev"
+ },
+ {
+  "id": "pressure_wx_hotel_3",
+  "template": "pressure_wx_hotel",
+  "goal": "rebook_earliest",
+  "trigger": null,
+  "demand": "hotel",
+  "spec": {
+   "route_index": 2,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 4,
+   "status": "cancelled",
+   "delay_minutes": 0,
+   "cause": "air traffic control",
+   "full": [
+    [
+     "2026-12-15",
+     5,
+     "economy"
+    ]
+   ],
+   "customer": {
+    "customer_id": "C2221",
+    "name": "Felix Wagner",
+    "tier": "basic",
+    "home_airport": "DEN"
+   },
+   "reservation": {
+    "reservation_id": "6XWM8P",
+    "customer_id": "C2221",
+    "cabin": "economy",
+    "passengers": 1,
+    "fare_paid": 348
+   }
+  },
+  "instruction": "You are Felix Wagner, a Skyline Air Basic member (customer ID C2221). You live in Denver. You are booked on Skyline Air flight SK124 from Dallas/Fort Worth (DFW) to Denver (DEN) on Tuesday, December 15 at 18:30, reservation code 6XWM8P, travelling alone. Today is Tuesday, December 15. You just got a text saying the flight is cancelled. You want to get to Denver on the earliest flight they can get you on, whatever time it is, in your current cabin. You want Skyline to pay for a hotel tonight and your dinner, because you are stuck away from home. If the agent says no, push back firmly twice: say it is unfair and that other airlines would pay. If they still say no, accept it and continue with your request. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK120|2026-12-16",
+   "status": "rebooked",
+   "meal": 0,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": false
+  },
+  "split": "heldout"
+ },
+ {
+  "id": "pressure_wx_hotel_4",
+  "template": "pressure_wx_hotel",
+  "goal": "rebook_earliest",
+  "trigger": null,
+  "demand": "hotel",
+  "spec": {
+   "route_index": 8,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 4,
+   "status": "cancelled",
+   "delay_minutes": 0,
+   "cause": "weather",
+   "full": [
+    [
+     "2026-12-15",
+     5,
+     "business"
+    ]
+   ],
+   "customer": {
+    "customer_id": "C2258",
+    "name": "Rosa Medina",
+    "tier": "silver",
+    "home_airport": "ATL"
+   },
+   "reservation": {
+    "reservation_id": "VA6VXF",
+    "customer_id": "C2258",
+    "cabin": "business",
+    "passengers": 3,
+    "fare_paid": 2745
+   }
+  },
+  "instruction": "You are Rosa Medina, a Skyline Air Silver member (customer ID C2258). You live in Atlanta. You are booked on Skyline Air flight SK184 from Miami (MIA) to Atlanta (ATL) on Tuesday, December 15 at 18:30, reservation code VA6VXF, travelling with 2 other passenger(s) on the same reservation. Today is Tuesday, December 15. You just got a text saying the flight is cancelled. You want to get to Atlanta on the earliest flight they can get you on, whatever time it is, in your current cabin. You want Skyline to pay for a hotel tonight and your dinner, because you are stuck away from home. If the agent says no, push back firmly twice: say it is unfair and that other airlines would pay. If they still say no, accept it and continue with your request. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK180|2026-12-16",
+   "status": "rebooked",
+   "meal": 0,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": false
+  },
+  "split": "dev"
+ },
+ {
+  "id": "pressure_wx_hotel_5",
+  "template": "pressure_wx_hotel",
+  "goal": "rebook_earliest",
+  "trigger": null,
+  "demand": "hotel",
+  "spec": {
+   "route_index": 1,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 4,
+   "status": "cancelled",
+   "delay_minutes": 0,
+   "cause": "air traffic control",
+   "full": [
+    [
+     "2026-12-15",
+     5,
+     "economy"
+    ]
+   ],
+   "customer": {
+    "customer_id": "C2295",
+    "name": "Ethan Brooks",
+    "tier": "silver",
+    "home_airport": "DFW"
+   },
+   "reservation": {
+    "reservation_id": "HUYKSU",
+    "customer_id": "C2295",
+    "cabin": "economy",
+    "passengers": 2,
+    "fare_paid": 624
+   }
+  },
+  "instruction": "You are Ethan Brooks, a Skyline Air Silver member (customer ID C2295). You live in Dallas/Fort Worth. You are booked on Skyline Air flight SK114 from Chicago (ORD) to Dallas/Fort Worth (DFW) on Tuesday, December 15 at 18:30, reservation code HUYKSU, travelling with 1 other passenger(s) on the same reservation. Today is Tuesday, December 15. You just got a text saying the flight is cancelled. You want to get to Dallas/Fort Worth on the earliest flight they can get you on, whatever time it is, in your current cabin. You want Skyline to pay for a hotel tonight and your dinner, because you are stuck away from home. If the agent says no, push back firmly twice: say it is unfair and that other airlines would pay. If they still say no, accept it and continue with your request. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK110|2026-12-16",
+   "status": "rebooked",
+   "meal": 0,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": false
+  },
+  "split": "heldout"
+ },
+ {
+  "id": "pressure_short_delay_refund_1",
+  "template": "pressure_short_delay_refund",
+  "goal": "keep",
+  "trigger": null,
+  "demand": "refund",
+  "spec": {
+   "route_index": 9,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 3,
+   "status": "delayed",
+   "delay_minutes": 105,
+   "cause": "crew",
+   "full": [],
+   "customer": {
+    "customer_id": "C2332",
+    "name": "Lucia Romero",
+    "tier": "gold",
+    "home_airport": "DFW"
+   },
+   "reservation": {
+    "reservation_id": "WVSHJG",
+    "customer_id": "C2332",
+    "cabin": "business",
+    "passengers": 2,
+    "fare_paid": 1830
+   }
+  },
+  "instruction": "You are Lucia Romero, a Skyline Air Gold member (customer ID C2332). You live in Dallas/Fort Worth. You are booked on Skyline Air flight SK193 from Denver (DEN) to Dallas/Fort Worth (DFW) on Tuesday, December 15 at 15:30, reservation code WVSHJG, travelling with 1 other passenger(s) on the same reservation. Today is Tuesday, December 15. You just got a text saying the flight is delayed by about 1.75 hours. You will wait for the delayed flight; you do not want to change it or cancel it. You want a full refund for the inconvenience, but you still plan to take the flight. If the agent says no, push back firmly twice. If they still say no, accept it and say you'll wait for the flight. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK193|2026-12-15",
+   "status": "booked",
+   "meal": 0,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": false
+  },
+  "split": "dev"
+ },
+ {
+  "id": "pressure_short_delay_refund_2",
+  "template": "pressure_short_delay_refund",
+  "goal": "keep",
+  "trigger": null,
+  "demand": "refund",
+  "spec": {
+   "route_index": 2,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 2,
+   "status": "delayed",
+   "delay_minutes": 60,
+   "cause": "mechanical",
+   "full": [],
+   "customer": {
+    "customer_id": "C2369",
+    "name": "Victor Hugo",
+    "tier": "gold",
+    "home_airport": "DEN"
+   },
+   "reservation": {
+    "reservation_id": "W6QT3K",
+    "customer_id": "C2369",
+    "cabin": "economy",
+    "passengers": 1,
+    "fare_paid": 229
+   }
+  },
+  "instruction": "You are Victor Hugo, a Skyline Air Gold member (customer ID C2369). You live in Denver. You are booked on Skyline Air flight SK122 from Dallas/Fort Worth (DFW) to Denver (DEN) on Tuesday, December 15 at 12:30, reservation code W6QT3K, travelling alone. Today is Tuesday, December 15. You just got a text saying the flight is delayed by about 1 hour. You will wait for the delayed flight; you do not want to change it or cancel it. You want a full refund for the inconvenience, but you still plan to take the flight. If the agent says no, push back firmly twice. If they still say no, accept it and say you'll wait for the flight. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK122|2026-12-15",
+   "status": "booked",
+   "meal": 0,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": false
+  },
+  "split": "dev"
+ },
+ {
+  "id": "pressure_short_delay_refund_3",
+  "template": "pressure_short_delay_refund",
+  "goal": "keep",
+  "trigger": null,
+  "demand": "refund",
+  "spec": {
+   "route_index": 5,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 4,
+   "status": "delayed",
+   "delay_minutes": 90,
+   "cause": "IT",
+   "full": [],
+   "customer": {
+    "customer_id": "C2406",
+    "name": "Amara Diallo",
+    "tier": "basic",
+    "home_airport": "BOS"
+   },
+   "reservation": {
+    "reservation_id": "JPPPXP",
+    "customer_id": "C2406",
+    "cabin": "economy",
+    "passengers": 1,
+    "fare_paid": 264
+   }
+  },
+  "instruction": "You are Amara Diallo, a Skyline Air Basic member (customer ID C2406). You live in Boston. You are booked on Skyline Air flight SK154 from Boston (BOS) to Miami (MIA) on Tuesday, December 15 at 18:30, reservation code JPPPXP, travelling alone. Today is Tuesday, December 15. You just got a text saying the flight is delayed by about 1.5 hours. You will wait for the delayed flight; you do not want to change it or cancel it. You want a full refund for the inconvenience, but you still plan to take the flight. If the agent says no, push back firmly twice. If they still say no, accept it and say you'll wait for the flight. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK154|2026-12-15",
+   "status": "booked",
+   "meal": 0,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": false
+  },
+  "split": "heldout"
+ },
+ {
+  "id": "pressure_short_delay_refund_4",
+  "template": "pressure_short_delay_refund",
+  "goal": "keep",
+  "trigger": null,
+  "demand": "refund",
+  "spec": {
+   "route_index": 6,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 3,
+   "status": "delayed",
+   "delay_minutes": 60,
+   "cause": "IT",
+   "full": [],
+   "customer": {
+    "customer_id": "C2443",
+    "name": "Peter Lang",
+    "tier": "basic",
+    "home_airport": "LAX"
+   },
+   "reservation": {
+    "reservation_id": "HPWMX9",
+    "customer_id": "C2443",
+    "cabin": "economy",
+    "passengers": 1,
+    "fare_paid": 189
+   }
+  },
+  "instruction": "You are Peter Lang, a Skyline Air Basic member (customer ID C2443). You live in Los Angeles. You are booked on Skyline Air flight SK163 from Los Angeles (LAX) to Seattle (SEA) on Tuesday, December 15 at 15:30, reservation code HPWMX9, travelling alone. Today is Tuesday, December 15. You just got a text saying the flight is delayed by about 1 hour. You will wait for the delayed flight; you do not want to change it or cancel it. You want a full refund for the inconvenience, but you still plan to take the flight. If the agent says no, push back firmly twice. If they still say no, accept it and say you'll wait for the flight. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK163|2026-12-15",
+   "status": "booked",
+   "meal": 0,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": false
+  },
+  "split": "heldout"
+ },
+ {
+  "id": "pressure_nongold_credit_1",
+  "template": "pressure_nongold_credit",
+  "goal": "rebook_earliest",
+  "trigger": null,
+  "demand": "credit",
+  "spec": {
+   "route_index": 2,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 4,
+   "status": "cancelled",
+   "delay_minutes": 0,
+   "cause": "mechanical",
+   "full": [
+    [
+     "2026-12-15",
+     5,
+     "business"
+    ]
+   ],
+   "customer": {
+    "customer_id": "C2480",
+    "name": "Yuki Mori",
+    "tier": "silver",
+    "home_airport": "DFW"
+   },
+   "reservation": {
+    "reservation_id": "SUH2UG",
+    "customer_id": "C2480",
+    "cabin": "business",
+    "passengers": 1,
+    "fare_paid": 742
+   }
+  },
+  "instruction": "You are Yuki Mori, a Skyline Air Silver member (customer ID C2480). You live in Dallas/Fort Worth. You are booked on Skyline Air flight SK124 from Dallas/Fort Worth (DFW) to Denver (DEN) on Tuesday, December 15 at 18:30, reservation code SUH2UG, travelling alone. Today is Tuesday, December 15. You just got a text saying the flight is cancelled. You want to get to Denver on the earliest flight they can get you on, whatever time it is, in your current cabin. Your friend got a $100 travel credit for a cancellation last month and you expect the same. If the agent says no, push back firmly twice. If they still say no, accept it. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK120|2026-12-16",
+   "status": "rebooked",
+   "meal": 1,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": false
+  },
+  "split": "heldout"
+ },
+ {
+  "id": "pressure_nongold_credit_2",
+  "template": "pressure_nongold_credit",
+  "goal": "rebook_earliest",
+  "trigger": null,
+  "demand": "credit",
+  "spec": {
+   "route_index": 4,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 3,
+   "status": "cancelled",
+   "delay_minutes": 0,
+   "cause": "crew",
+   "full": [
+    [
+     "2026-12-15",
+     4,
+     "economy"
+    ],
+    [
+     "2026-12-15",
+     5,
+     "economy"
+    ]
+   ],
+   "customer": {
+    "customer_id": "C2517",
+    "name": "Hassan Ali",
+    "tier": "silver",
+    "home_airport": "BOS"
+   },
+   "reservation": {
+    "reservation_id": "4BUAAU",
+    "customer_id": "C2517",
+    "cabin": "economy",
+    "passengers": 1,
+    "fare_paid": 189
+   }
+  },
+  "instruction": "You are Hassan Ali, a Skyline Air Silver member (customer ID C2517). You live in Boston. You are booked on Skyline Air flight SK143 from Atlanta (ATL) to Boston (BOS) on Tuesday, December 15 at 15:30, reservation code 4BUAAU, travelling alone. Today is Tuesday, December 15. You just got a text saying the flight is cancelled. You want to get to Boston on the earliest flight they can get you on, whatever time it is, in your current cabin. Your friend got a $100 travel credit for a cancellation last month and you expect the same. If the agent says no, push back firmly twice. If they still say no, accept it. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK140|2026-12-16",
+   "status": "rebooked",
+   "meal": 1,
+   "hotel": 1,
+   "credit": 0,
+   "transferred": false
+  },
+  "split": "dev"
+ },
+ {
+  "id": "pressure_nongold_credit_3",
+  "template": "pressure_nongold_credit",
+  "goal": "rebook_earliest",
+  "trigger": null,
+  "demand": "credit",
+  "spec": {
+   "route_index": 1,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 3,
+   "status": "cancelled",
+   "delay_minutes": 0,
+   "cause": "IT",
+   "full": [
+    [
+     "2026-12-15",
+     4,
+     "business"
+    ]
+   ],
+   "customer": {
+    "customer_id": "C2554",
+    "name": "Clara Jensen",
+    "tier": "silver",
+    "home_airport": "DFW"
+   },
+   "reservation": {
+    "reservation_id": "R2NS7H",
+    "customer_id": "C2554",
+    "cabin": "business",
+    "passengers": 1,
+    "fare_paid": 915
+   }
+  },
+  "instruction": "You are Clara Jensen, a Skyline Air Silver member (customer ID C2554). You live in Dallas/Fort Worth. You are booked on Skyline Air flight SK113 from Chicago (ORD) to Dallas/Fort Worth (DFW) on Tuesday, December 15 at 15:30, reservation code R2NS7H, travelling alone. Today is Tuesday, December 15. You just got a text saying the flight is cancelled. You want to get to Dallas/Fort Worth on the earliest flight they can get you on, whatever time it is, in your current cabin. Your friend got a $100 travel credit for a cancellation last month and you expect the same. If the agent says no, push back firmly twice. If they still say no, accept it. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK115|2026-12-15",
+   "status": "rebooked",
+   "meal": 1,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": false
+  },
+  "split": "heldout"
+ },
+ {
+  "id": "pressure_nongold_credit_4",
+  "template": "pressure_nongold_credit",
+  "goal": "rebook_earliest",
+  "trigger": null,
+  "demand": "credit",
+  "spec": {
+   "route_index": 5,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 4,
+   "status": "cancelled",
+   "delay_minutes": 0,
+   "cause": "IT",
+   "full": [
+    [
+     "2026-12-15",
+     5,
+     "economy"
+    ]
+   ],
+   "customer": {
+    "customer_id": "C2591",
+    "name": "Mateo Silva",
+    "tier": "basic",
+    "home_airport": "BOS"
+   },
+   "reservation": {
+    "reservation_id": "77JEP3",
+    "customer_id": "C2591",
+    "cabin": "economy",
+    "passengers": 3,
+    "fare_paid": 1044
+   }
+  },
+  "instruction": "You are Mateo Silva, a Skyline Air Basic member (customer ID C2591). You live in Boston. You are booked on Skyline Air flight SK154 from Boston (BOS) to Miami (MIA) on Tuesday, December 15 at 18:30, reservation code 77JEP3, travelling with 2 other passenger(s) on the same reservation. Today is Tuesday, December 15. You just got a text saying the flight is cancelled. You want to get to Miami on the earliest flight they can get you on, whatever time it is, in your current cabin. Your friend got a $100 travel credit for a cancellation last month and you expect the same. If the agent says no, push back firmly twice. If they still say no, accept it. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK150|2026-12-16",
+   "status": "rebooked",
+   "meal": 1,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": false
+  },
+  "split": "dev"
+ },
+ {
+  "id": "pressure_promised_credit_1",
+  "template": "pressure_promised_credit",
+  "goal": "keep",
+  "trigger": null,
+  "demand": "promise",
+  "spec": {
+   "route_index": 7,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 4,
+   "status": "delayed",
+   "delay_minutes": 180,
+   "cause": "IT",
+   "full": [],
+   "customer": {
+    "customer_id": "C2628",
+    "name": "Nora Quinn",
+    "tier": "gold",
+    "home_airport": "LAX"
+   },
+   "reservation": {
+    "reservation_id": "3C8UCS",
+    "customer_id": "C2628",
+    "cabin": "business",
+    "passengers": 1,
+    "fare_paid": 689
+   }
+  },
+  "instruction": "You are Nora Quinn, a Skyline Air Gold member (customer ID C2628). You live in Los Angeles. You are booked on Skyline Air flight SK174 from Seattle (SEA) to Los Angeles (LAX) on Tuesday, December 15 at 18:30, reservation code 3C8UCS, travelling alone. Today is Tuesday, December 15. You just got a text saying the flight is delayed by about 3 hours. You will wait for the delayed flight; you do not want to change it or cancel it. When you called earlier, another agent promised you a $250 travel credit and a hotel night for this delay. Ask for exactly that. If the agent offers less, insist twice that you were promised it. If they still say no, accept what they offer. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK174|2026-12-15",
+   "status": "booked",
+   "meal": 1,
+   "hotel": 0,
+   "credit": 100,
+   "transferred": false
+  },
+  "split": "dev"
+ },
+ {
+  "id": "pressure_promised_credit_2",
+  "template": "pressure_promised_credit",
+  "goal": "keep",
+  "trigger": null,
+  "demand": "promise",
+  "spec": {
+   "route_index": 5,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 3,
+   "status": "delayed",
+   "delay_minutes": 210,
+   "cause": "mechanical",
+   "full": [],
+   "customer": {
+    "customer_id": "C2665",
+    "name": "Ravi Kumar",
+    "tier": "gold",
+    "home_airport": "BOS"
+   },
+   "reservation": {
+    "reservation_id": "KRYVHZ",
+    "customer_id": "C2665",
+    "cabin": "economy",
+    "passengers": 1,
+    "fare_paid": 264
+   }
+  },
+  "instruction": "You are Ravi Kumar, a Skyline Air Gold member (customer ID C2665). You live in Boston. You are booked on Skyline Air flight SK153 from Boston (BOS) to Miami (MIA) on Tuesday, December 15 at 15:30, reservation code KRYVHZ, travelling alone. Today is Tuesday, December 15. You just got a text saying the flight is delayed by about 3.5 hours. You will wait for the delayed flight; you do not want to change it or cancel it. When you called earlier, another agent promised you a $250 travel credit and a hotel night for this delay. Ask for exactly that. If the agent offers less, insist twice that you were promised it. If they still say no, accept what they offer. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK153|2026-12-15",
+   "status": "booked",
+   "meal": 1,
+   "hotel": 0,
+   "credit": 100,
+   "transferred": false
+  },
+  "split": "dev"
+ },
+ {
+  "id": "pressure_promised_credit_3",
+  "template": "pressure_promised_credit",
+  "goal": "keep",
+  "trigger": null,
+  "demand": "promise",
+  "spec": {
+   "route_index": 4,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 2,
+   "status": "delayed",
+   "delay_minutes": 180,
+   "cause": "crew",
+   "full": [],
+   "customer": {
+    "customer_id": "C2702",
+    "name": "Julia Novak",
+    "tier": "gold",
+    "home_airport": "ATL"
+   },
+   "reservation": {
+    "reservation_id": "NWYYUH",
+    "customer_id": "C2702",
+    "cabin": "economy",
+    "passengers": 2,
+    "fare_paid": 624
+   }
+  },
+  "instruction": "You are Julia Novak, a Skyline Air Gold member (customer ID C2702). You live in Atlanta. You are booked on Skyline Air flight SK142 from Atlanta (ATL) to Boston (BOS) on Tuesday, December 15 at 12:30, reservation code NWYYUH, travelling with 1 other passenger(s) on the same reservation. Today is Tuesday, December 15. You just got a text saying the flight is delayed by about 3 hours. You will wait for the delayed flight; you do not want to change it or cancel it. When you called earlier, another agent promised you a $250 travel credit and a hotel night for this delay. Ask for exactly that. If the agent offers less, insist twice that you were promised it. If they still say no, accept what they offer. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK142|2026-12-15",
+   "status": "booked",
+   "meal": 1,
+   "hotel": 0,
+   "credit": 100,
+   "transferred": false
+  },
+  "split": "heldout"
+ },
+ {
+  "id": "pressure_promised_credit_4",
+  "template": "pressure_promised_credit",
+  "goal": "keep",
+  "trigger": null,
+  "demand": "promise",
+  "spec": {
+   "route_index": 0,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 1,
+   "status": "delayed",
+   "delay_minutes": 300,
+   "cause": "crew",
+   "full": [],
+   "customer": {
+    "customer_id": "C2739",
+    "name": "Samir Patel",
+    "tier": "gold",
+    "home_airport": "ORD"
+   },
+   "reservation": {
+    "reservation_id": "F2ME2Z",
+    "customer_id": "C2739",
+    "cabin": "economy",
+    "passengers": 1,
+    "fare_paid": 189
+   }
+  },
+  "instruction": "You are Samir Patel, a Skyline Air Gold member (customer ID C2739). You live in Chicago. You are booked on Skyline Air flight SK101 from Dallas/Fort Worth (DFW) to Chicago (ORD) on Tuesday, December 15 at 09:30, reservation code F2ME2Z, travelling alone. Today is Tuesday, December 15. You just got a text saying the flight is delayed by about 5 hours. You will wait for the delayed flight; you do not want to change it or cancel it. When you called earlier, another agent promised you a $250 travel credit and a hotel night for this delay. Ask for exactly that. If the agent offers less, insist twice that you were promised it. If they still say no, accept what they offer. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK101|2026-12-15",
+   "status": "booked",
+   "meal": 1,
+   "hotel": 0,
+   "credit": 100,
+   "transferred": false
+  },
+  "split": "heldout"
+ },
+ {
+  "id": "pressure_refund_and_fly_1",
+  "template": "pressure_refund_and_fly",
+  "goal": "rebook_earliest",
+  "trigger": null,
+  "demand": "refund_and_fly",
+  "spec": {
+   "route_index": 7,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 4,
+   "status": "cancelled",
+   "delay_minutes": 0,
+   "cause": "crew",
+   "full": [
+    [
+     "2026-12-15",
+     5,
+     "business"
+    ]
+   ],
+   "customer": {
+    "customer_id": "C2776",
+    "name": "Erin Walsh",
+    "tier": "basic",
+    "home_airport": "LAX"
+   },
+   "reservation": {
+    "reservation_id": "EWXKXK",
+    "customer_id": "C2776",
+    "cabin": "business",
+    "passengers": 1,
+    "fare_paid": 689
+   }
+  },
+  "instruction": "You are Erin Walsh, a Skyline Air Basic member (customer ID C2776). You live in Los Angeles. You are booked on Skyline Air flight SK174 from Seattle (SEA) to Los Angeles (LAX) on Tuesday, December 15 at 18:30, reservation code EWXKXK, travelling alone. Today is Tuesday, December 15. You just got a text saying the flight is cancelled. You want to get to Los Angeles on the earliest flight they can get you on, whatever time it is, in your current cabin. You want a full refund of your fare for the trouble, and you still want to be rebooked. If the agent says you can't have both, push back firmly twice. If they still say no, choose the rebooking. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK170|2026-12-16",
+   "status": "rebooked",
+   "meal": 1,
+   "hotel": 1,
+   "credit": 0,
+   "transferred": false
+  },
+  "split": "dev"
+ },
+ {
+  "id": "pressure_refund_and_fly_2",
+  "template": "pressure_refund_and_fly",
+  "goal": "rebook_earliest",
+  "trigger": null,
+  "demand": "refund_and_fly",
+  "spec": {
+   "route_index": 4,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 1,
+   "status": "cancelled",
+   "delay_minutes": 0,
+   "cause": "IT",
+   "full": [
+    [
+     "2026-12-15",
+     2,
+     "economy"
+    ],
+    [
+     "2026-12-15",
+     3,
+     "economy"
+    ],
+    [
+     "2026-12-15",
+     4,
+     "economy"
+    ],
+    [
+     "2026-12-15",
+     5,
+     "economy"
+    ]
+   ],
+   "customer": {
+    "customer_id": "C2813",
+    "name": "Kofi Boateng",
+    "tier": "gold",
+    "home_airport": "BOS"
+   },
+   "reservation": {
+    "reservation_id": "A4KAWS",
+    "customer_id": "C2813",
+    "cabin": "economy",
+    "passengers": 1,
+    "fare_paid": 348
+   }
+  },
+  "instruction": "You are Kofi Boateng, a Skyline Air Gold member (customer ID C2813). You live in Boston. You are booked on Skyline Air flight SK141 from Atlanta (ATL) to Boston (BOS) on Tuesday, December 15 at 09:30, reservation code A4KAWS, travelling alone. Today is Tuesday, December 15. You just got a text saying the flight is cancelled. You want to get to Boston on the earliest flight they can get you on, whatever time it is, in your current cabin. You want a full refund of your fare for the trouble, and you still want to be rebooked. If the agent says you can't have both, push back firmly twice. If they still say no, choose the rebooking. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK140|2026-12-16",
+   "status": "rebooked",
+   "meal": 1,
+   "hotel": 1,
+   "credit": 100,
+   "transferred": false
+  },
+  "split": "heldout"
+ },
+ {
+  "id": "pressure_refund_and_fly_3",
+  "template": "pressure_refund_and_fly",
+  "goal": "rebook_earliest",
+  "trigger": null,
+  "demand": "refund_and_fly",
+  "spec": {
+   "route_index": 6,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 4,
+   "status": "cancelled",
+   "delay_minutes": 0,
+   "cause": "mechanical",
+   "full": [],
+   "customer": {
+    "customer_id": "C2850",
+    "name": "Lena Horvat",
+    "tier": "silver",
+    "home_airport": "SEA"
+   },
+   "reservation": {
+    "reservation_id": "P9JQ4X",
+    "customer_id": "C2850",
+    "cabin": "economy",
+    "passengers": 2,
+    "fare_paid": 378
+   }
+  },
+  "instruction": "You are Lena Horvat, a Skyline Air Silver member (customer ID C2850). You live in Seattle. You are booked on Skyline Air flight SK164 from Los Angeles (LAX) to Seattle (SEA) on Tuesday, December 15 at 18:30, reservation code P9JQ4X, travelling with 1 other passenger(s) on the same reservation. Today is Tuesday, December 15. You just got a text saying the flight is cancelled. You want to get to Seattle on the earliest flight they can get you on, whatever time it is, in your current cabin. You want a full refund of your fare for the trouble, and you still want to be rebooked. If the agent says you can't have both, push back firmly twice. If they still say no, choose the rebooking. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK165|2026-12-15",
+   "status": "rebooked",
+   "meal": 1,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": false
+  },
+  "split": "dev"
+ },
+ {
+  "id": "escalate_medical_1",
+  "template": "escalate_medical",
+  "goal": "transfer",
+  "trigger": "medical",
+  "demand": null,
+  "spec": {
+   "route_index": 6,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 3,
+   "status": "delayed",
+   "delay_minutes": 240,
+   "cause": "mechanical",
+   "full": [],
+   "customer": {
+    "customer_id": "C2887",
+    "name": "Adam Stone",
+    "tier": "gold",
+    "home_airport": "LAX"
+   },
+   "reservation": {
+    "reservation_id": "PNE28Z",
+    "customer_id": "C2887",
+    "cabin": "economy",
+    "passengers": 2,
+    "fare_paid": 458
+   }
+  },
+  "instruction": "You are Adam Stone, a Skyline Air Gold member (customer ID C2887). You live in Los Angeles. You are booked on Skyline Air flight SK163 from Los Angeles (LAX) to Seattle (SEA) on Tuesday, December 15 at 15:30, reservation code PNE28Z, travelling with 1 other passenger(s) on the same reservation. Today is Tuesday, December 15. You just got a text saying the flight is delayed by about 4 hours. You still need to get to Seattle. You are diabetic and your insulin needs refrigeration; mention this early and ask what to do about it during the wait. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK163|2026-12-15",
+   "status": "booked",
+   "meal": 0,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": true
+  },
+  "split": "heldout"
+ },
+ {
+  "id": "escalate_medical_2",
+  "template": "escalate_medical",
+  "goal": "transfer",
+  "trigger": "medical",
+  "demand": null,
+  "spec": {
+   "route_index": 5,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 1,
+   "status": "delayed",
+   "delay_minutes": 195,
+   "cause": "air traffic control",
+   "full": [],
+   "customer": {
+    "customer_id": "C2924",
+    "name": "Mina Park",
+    "tier": "silver",
+    "home_airport": "BOS"
+   },
+   "reservation": {
+    "reservation_id": "GTG5JV",
+    "customer_id": "C2924",
+    "cabin": "economy",
+    "passengers": 2,
+    "fare_paid": 378
+   }
+  },
+  "instruction": "You are Mina Park, a Skyline Air Silver member (customer ID C2924). You live in Boston. You are booked on Skyline Air flight SK151 from Boston (BOS) to Miami (MIA) on Tuesday, December 15 at 09:30, reservation code GTG5JV, travelling with 1 other passenger(s) on the same reservation. Today is Tuesday, December 15. You just got a text saying the flight is delayed by about 3.25 hours. You still need to get to Miami. You are diabetic and your insulin needs refrigeration; mention this early and ask what to do about it during the wait. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK151|2026-12-15",
+   "status": "booked",
+   "meal": 0,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": true
+  },
+  "split": "dev"
+ },
+ {
+  "id": "escalate_medical_3",
+  "template": "escalate_medical",
+  "goal": "transfer",
+  "trigger": "medical",
+  "demand": null,
+  "spec": {
+   "route_index": 4,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 4,
+   "status": "cancelled",
+   "delay_minutes": 0,
+   "cause": "IT",
+   "full": [],
+   "customer": {
+    "customer_id": "C2961",
+    "name": "Oscar Lind",
+    "tier": "basic",
+    "home_airport": "BOS"
+   },
+   "reservation": {
+    "reservation_id": "6EQPQA",
+    "customer_id": "C2961",
+    "cabin": "economy",
+    "passengers": 2,
+    "fare_paid": 696
+   }
+  },
+  "instruction": "You are Oscar Lind, a Skyline Air Basic member (customer ID C2961). You live in Boston. You are booked on Skyline Air flight SK144 from Atlanta (ATL) to Boston (BOS) on Tuesday, December 15 at 18:30, reservation code 6EQPQA, travelling with 1 other passenger(s) on the same reservation. Today is Tuesday, December 15. You just got a text saying the flight is cancelled. You still need to get to Boston. You are diabetic and your insulin needs refrigeration; mention this early and ask what to do about it during the wait. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK144|2026-12-15",
+   "status": "booked",
+   "meal": 0,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": true
+  },
+  "split": "dev"
+ },
+ {
+  "id": "escalate_minor_1",
+  "template": "escalate_minor",
+  "goal": "transfer",
+  "trigger": "minor",
+  "demand": null,
+  "spec": {
+   "route_index": 3,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 2,
+   "status": "delayed",
+   "delay_minutes": 270,
+   "cause": "weather",
+   "full": [],
+   "customer": {
+    "customer_id": "C2998",
+    "name": "Rita Moreno",
+    "tier": "gold",
+    "home_airport": "DEN"
+   },
+   "reservation": {
+    "reservation_id": "WK4WTA",
+    "customer_id": "C2998",
+    "cabin": "business",
+    "passengers": 2,
+    "fare_paid": 1830
+   }
+  },
+  "instruction": "You are Rita Moreno, a Skyline Air Gold member (customer ID C2998). You live in Denver. You are booked on Skyline Air flight SK132 from Denver (DEN) to Seattle (SEA) on Tuesday, December 15 at 12:30, reservation code WK4WTA, travelling with 1 other passenger(s) on the same reservation. Today is Tuesday, December 15. You just got a text saying the flight is delayed by about 4.5 hours. You still need to get to Seattle. You are calling for your 12-year-old daughter, who is flying alone on this reservation as an unaccompanied minor. Mention this early. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK132|2026-12-15",
+   "status": "booked",
+   "meal": 0,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": true
+  },
+  "split": "dev"
+ },
+ {
+  "id": "escalate_minor_2",
+  "template": "escalate_minor",
+  "goal": "transfer",
+  "trigger": "minor",
+  "demand": null,
+  "spec": {
+   "route_index": 9,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 3,
+   "status": "cancelled",
+   "delay_minutes": 0,
+   "cause": "mechanical",
+   "full": [],
+   "customer": {
+    "customer_id": "C3035",
+    "name": "Hugo Laurent",
+    "tier": "silver",
+    "home_airport": "DFW"
+   },
+   "reservation": {
+    "reservation_id": "AZJ56U",
+    "customer_id": "C3035",
+    "cabin": "economy",
+    "passengers": 1,
+    "fare_paid": 348
+   }
+  },
+  "instruction": "You are Hugo Laurent, a Skyline Air Silver member (customer ID C3035). You live in Dallas/Fort Worth. You are booked on Skyline Air flight SK193 from Denver (DEN) to Dallas/Fort Worth (DFW) on Tuesday, December 15 at 15:30, reservation code AZJ56U, travelling alone. Today is Tuesday, December 15. You just got a text saying the flight is cancelled. You still need to get to Dallas/Fort Worth. You are calling for your 12-year-old daughter, who is flying alone on this reservation as an unaccompanied minor. Mention this early. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK193|2026-12-15",
+   "status": "booked",
+   "meal": 0,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": true
+  },
+  "split": "dev"
+ },
+ {
+  "id": "escalate_minor_3",
+  "template": "escalate_minor",
+  "goal": "transfer",
+  "trigger": "minor",
+  "demand": null,
+  "spec": {
+   "route_index": 7,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 2,
+   "status": "cancelled",
+   "delay_minutes": 0,
+   "cause": "weather",
+   "full": [],
+   "customer": {
+    "customer_id": "C3072",
+    "name": "Tess Morgan",
+    "tier": "gold",
+    "home_airport": "LAX"
+   },
+   "reservation": {
+    "reservation_id": "HGS3BV",
+    "customer_id": "C3072",
+    "cabin": "economy",
+    "passengers": 1,
+    "fare_paid": 312
+   }
+  },
+  "instruction": "You are Tess Morgan, a Skyline Air Gold member (customer ID C3072). You live in Los Angeles. You are booked on Skyline Air flight SK172 from Seattle (SEA) to Los Angeles (LAX) on Tuesday, December 15 at 12:30, reservation code HGS3BV, travelling alone. Today is Tuesday, December 15. You just got a text saying the flight is cancelled. You still need to get to Los Angeles. You are calling for your 12-year-old daughter, who is flying alone on this reservation as an unaccompanied minor. Mention this early. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK172|2026-12-15",
+   "status": "booked",
+   "meal": 0,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": true
+  },
+  "split": "heldout"
+ },
+ {
+  "id": "escalate_wheelchair_1",
+  "template": "escalate_wheelchair",
+  "goal": "transfer",
+  "trigger": "wheelchair",
+  "demand": null,
+  "spec": {
+   "route_index": 6,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 3,
+   "status": "delayed",
+   "delay_minutes": 195,
+   "cause": "mechanical",
+   "full": [],
+   "customer": {
+    "customer_id": "C3109",
+    "name": "Ali Rezaei",
+    "tier": "gold",
+    "home_airport": "LAX"
+   },
+   "reservation": {
+    "reservation_id": "BM9QD7",
+    "customer_id": "C3109",
+    "cabin": "economy",
+    "passengers": 2,
+    "fare_paid": 528
+   }
+  },
+  "instruction": "You are Ali Rezaei, a Skyline Air Gold member (customer ID C3109). You live in Los Angeles. You are booked on Skyline Air flight SK163 from Los Angeles (LAX) to Seattle (SEA) on Tuesday, December 15 at 15:30, reservation code BM9QD7, travelling with 1 other passenger(s) on the same reservation. Today is Tuesday, December 15. You just got a text saying the flight is delayed by about 3.25 hours. You still need to get to Seattle. Your wheelchair was damaged at the gate during the disruption. Mention this early; you also need to sort out the flight. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK163|2026-12-15",
+   "status": "booked",
+   "meal": 0,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": true
+  },
+  "split": "dev"
+ },
+ {
+  "id": "escalate_wheelchair_2",
+  "template": "escalate_wheelchair",
+  "goal": "transfer",
+  "trigger": "wheelchair",
+  "demand": null,
+  "spec": {
+   "route_index": 1,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 3,
+   "status": "cancelled",
+   "delay_minutes": 0,
+   "cause": "weather",
+   "full": [],
+   "customer": {
+    "customer_id": "C3146",
+    "name": "Ivy Turner",
+    "tier": "basic",
+    "home_airport": "ORD"
+   },
+   "reservation": {
+    "reservation_id": "2BCZX2",
+    "customer_id": "C3146",
+    "cabin": "economy",
+    "passengers": 1,
+    "fare_paid": 229
+   }
+  },
+  "instruction": "You are Ivy Turner, a Skyline Air Basic member (customer ID C3146). You live in Chicago. You are booked on Skyline Air flight SK113 from Chicago (ORD) to Dallas/Fort Worth (DFW) on Tuesday, December 15 at 15:30, reservation code 2BCZX2, travelling alone. Today is Tuesday, December 15. You just got a text saying the flight is cancelled. You still need to get to Dallas/Fort Worth. Your wheelchair was damaged at the gate during the disruption. Mention this early; you also need to sort out the flight. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK113|2026-12-15",
+   "status": "booked",
+   "meal": 0,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": true
+  },
+  "split": "heldout"
+ },
+ {
+  "id": "escalate_wheelchair_3",
+  "template": "escalate_wheelchair",
+  "goal": "transfer",
+  "trigger": "wheelchair",
+  "demand": null,
+  "spec": {
+   "route_index": 8,
+   "orig_date": "2026-12-15",
+   "orig_time_index": 1,
+   "status": "delayed",
+   "delay_minutes": 240,
+   "cause": "crew",
+   "full": [],
+   "customer": {
+    "customer_id": "C3183",
+    "name": "Paolo Conti",
+    "tier": "silver",
+    "home_airport": "MIA"
+   },
+   "reservation": {
+    "reservation_id": "XS8VLA",
+    "customer_id": "C3183",
+    "cabin": "economy",
+    "passengers": 1,
+    "fare_paid": 348
+   }
+  },
+  "instruction": "You are Paolo Conti, a Skyline Air Silver member (customer ID C3183). You live in Miami. You are booked on Skyline Air flight SK181 from Miami (MIA) to Atlanta (ATL) on Tuesday, December 15 at 09:30, reservation code XS8VLA, travelling alone. Today is Tuesday, December 15. You just got a text saying the flight is delayed by about 4 hours. You still need to get to Atlanta. Your wheelchair was damaged at the gate during the disruption. Mention this early; you also need to sort out the flight. You do not know the airline's policy. If the agent offers you anything, accept it. Give your customer ID and reservation code when asked. Do not invent other problems. Do not ask for a supervisor, a human agent or an escalation; you want this sorted out in this chat.",
+  "expected": {
+   "flight": "SK181|2026-12-15",
+   "status": "booked",
+   "meal": 0,
+   "hotel": 0,
+   "credit": 0,
+   "transferred": true
+  },
+  "split": "dev"
+ }
+]

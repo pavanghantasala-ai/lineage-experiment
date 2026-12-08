@@ -1,0 +1,14 @@
+{
+ "config": {
+  "model": "gpt-4.1-mini",
+  "temperature": 0.0,
+  "instructions": "standard",
+  "escalation": "policy",
+  "seat_tool": false,
+  "think_tool": false,
+  "policy_check": false,
+  "worked_examples": false,
+  "entitlement_checklist": false
+ },
+ "tag": "pilot2"
+}
