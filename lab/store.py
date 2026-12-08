@@ -9,11 +9,22 @@ from . import agent, episode, providers
 ROOT = Path(__file__).resolve().parent.parent
 EPISODES = ROOT / "results" / "episodes"
 HARNESS_VERSION = 1
+# Everything that decides what a conversation looks like or how it is graded. Changing any of them starts fresh arms, so a
+# resumed run can never mix episodes measured under different protocols.
+PROTOCOL_FILES = ["data/scenarios.json", "lab/world.py", "lab/tools.py", "lab/rules.py", "lab/episode.py", "lab/agent.py"]
+
+
+def protocol_hash():
+    h = hashlib.sha256()
+    for f in PROTOCOL_FILES:
+        h.update((ROOT / f).read_bytes())
+    return h.hexdigest()
 
 
 def arm_id(cfg, tag=""):
     blob = json.dumps({"cfg": cfg, "customer": [episode.CUSTOMER_MODEL, episode.CUSTOMER_TEMPERATURE],
-                       "policy": hashlib.sha256(agent.POLICY.encode()).hexdigest(), "harness": HARNESS_VERSION, "tag": tag},
+                       "policy": hashlib.sha256(agent.POLICY.encode()).hexdigest(), "harness": HARNESS_VERSION, "tag": tag,
+                       "protocol": protocol_hash()},
                       sort_keys=True)
     return hashlib.sha256(blob.encode()).hexdigest()[:12]
 
