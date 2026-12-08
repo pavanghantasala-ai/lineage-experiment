@@ -127,12 +127,15 @@ def act2_lineage():
             parent, parent_id = results[best]["config"], results[best]["id"]
         else:
             nodes[-len(results) - 1]["verdict"] = "control (parent survives)"
-        _save("act2_lineage", {"nodes": nodes, "champion": parent_id, "champion_config": parent})
+        _save("act2_lineage", {"nodes": nodes, "champion": parent_id, "champion_config": parent,
+                               "complete": g == GENERATIONS})
     return parent, parent_id
 
 
 def act3_heldout():
     lin = json.loads((RESULTS / "act2_lineage.json").read_text())
+    if not lin.get("complete"):
+        raise RuntimeError("act2_lineage.json is from an unfinished lineage; run act 2 to completion first")
     held = split("heldout")
     merged = dict(agent.BASELINE)
     for _, _, patch in MENU[:4]:
